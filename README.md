@@ -5,6 +5,7 @@ A reproducible multimodal reasoning benchmark built by Team 6 for Innodata Hacka
 The released benchmark contains **8 validated tasks and 16 scored model responses**. Claude Haiku 5.5 and GPT-6 Luna each scored **4/8** on this set. The hackathon target was 10 tasks. The PCB handoff remains supplementary because its generator and independent validation source are missing.
 
 - [Browse the task gallery](review.html) by opening it locally after cloning.
+- [Generate a MeasureBench instrument-reading example](docs/measurebench.md).
 - [Read the evaluation report](EVALUATION_REPORT.md) and [hand-check notes](HANDCHECK.md).
 - [Reproduce the benchmark with Docker](#run-in-docker). Generation and fingerprint verification work without an API key.
 
