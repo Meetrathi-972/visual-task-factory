@@ -1,0 +1,48 @@
+{
+  "task_id": "connectome_critical_count_L6_s1",
+  "image": "images/connectome_critical_count_L6_s1.png",
+  "question": "This diagram shows a synthetic brain connectivity network. Each circle is a neural region. Each arrow is a one-way connection: a signal can only travel along it in the direction of the arrowhead. Where two regions are joined by two curved arrows, these are two separate one-way connections. Each connection is labelled with its conduction delay in milliseconds. A signal travels from the sensory input region A1 (marked IN) to the motor output region SMA (marked OUT) along the route with the smallest total delay. A connection is critical if removing it on its own would increase the smallest total delay from A1 to SMA, or leave no route at all. How many connections in the network are critical? Answer with a whole number.",
+  "answer": 4,
+  "answer_type": "integer",
+  "question_type": "critical_count_L6",
+  "family": "connectome",
+  "level": 6,
+  "seed": 1,
+  "generator_version": "devtcu-1.2",
+  "data": "data/connectome_critical_count_L6_s1.json",
+  "target_mistake": "ignored_arrow_direction",
+  "wrong_answers": {
+    "ignored_arrow_direction": 1
+  },
+  "references": [
+    "Dijkstra EW. A note on two problems in connexion with graphs. Numer Math. 1959;1:269-271",
+    "Sporns O. Networks of the Brain. MIT Press, 2010 (modular, redundant connectivity)"
+  ],
+  "checks": {
+    "passed": true,
+    "checks": {
+      "answer_recomputed": true,
+      "answer_unique": true,
+      "wrong_methods_rejected": true,
+      "labels_present": true,
+      "labels_legible": true,
+      "labels_inked": true,
+      "image_reproduced_from_saved_data": true,
+      "layout_recomputed_from_saved_data": true,
+      "edges_match_adjacency": true,
+      "source_metadata_consistent": true
+    },
+    "details": {
+      "answer_recomputed": "generator=4 second_method=4",
+      "answer_unique": "independent solver returned a single finite result: 4",
+      "wrong_methods_rejected": "1 named mistakes tested; inside tolerance: none",
+      "labels_present": "14 expected; missing: none",
+      "labels_legible": "40 labels; none outside, too small or overlapping",
+      "labels_inked": "40 label boxes probed on the PNG; no ink in: none",
+      "image_reproduced_from_saved_data": "all decoded RGBA pixels match a fresh rendering",
+      "layout_recomputed_from_saved_data": "all measured label text, sizes, boxes and geometry agree",
+      "edges_match_adjacency": "20 stored connections, 164 probes on drawn lines; missing: none; 109 probes between unconnected regions; phantom lines: none; 20 line ends checked (0 inhibitory bars, 20 arrowheads) at target and source; wrong: none",
+      "source_metadata_consistent": "seed, version, type, graph structure and question agree"
+    }
+  }
+}

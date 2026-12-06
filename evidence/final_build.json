@@ -1,0 +1,18 @@
+{
+  "valid": 8,
+  "total": 8,
+  "pipelines": [
+    "brain",
+    "connectome",
+    "cross_sections",
+    "fiber",
+    "finance",
+    "measurebench",
+    "reconstruction",
+    "spc"
+  ],
+  "wall_seconds": 62.764,
+  "python": "3.12.10",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+  "verified_reported": true
+}

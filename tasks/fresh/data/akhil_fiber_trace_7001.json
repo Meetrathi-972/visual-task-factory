@@ -1,0 +1,86 @@
+{
+ "seed": 7001,
+ "generator_version": "fiber-3.0",
+ "stage1": [
+  7,
+  4,
+  5,
+  12,
+  9,
+  1,
+  8,
+  10,
+  3,
+  11,
+  6,
+  2
+ ],
+ "trunk1": "B",
+ "stage3": [
+  2,
+  6,
+  8,
+  1,
+  9,
+  7,
+  10,
+  12,
+  5,
+  3,
+  11,
+  4
+ ],
+ "trunk2": "C",
+ "stage5": [
+  2,
+  8,
+  12,
+  7,
+  4,
+  6,
+  11,
+  9,
+  1,
+  5,
+  10,
+  3
+ ],
+ "trace": {
+  "source_port": 1,
+  "path": [
+   1,
+   7,
+   6,
+   7,
+   8,
+   9
+  ],
+  "answer": 9,
+  "traps": {
+   "ignored_both_trunks": 5,
+   "ignored_trunk1": 1,
+   "ignored_trunk2": 11,
+   "swapped_trunk_rules": 2
+  }
+ },
+ "fault": {
+  "cut_stage": 3,
+  "cut_cord_from_port": 5,
+  "cut_cord_to_port": 9,
+  "cut_point_index": 20,
+  "answer": 7,
+  "victim_path": [
+   7,
+   8,
+   5,
+   9,
+   10,
+   5
+  ],
+  "traps": {
+   "ignored_both_trunks": 3,
+   "ignored_trunk1": 3,
+   "read_cut_cord_far_end": 2
+  }
+ }
+}

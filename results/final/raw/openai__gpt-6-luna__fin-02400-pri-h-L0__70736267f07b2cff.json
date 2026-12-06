@@ -1,0 +1,122 @@
+{
+  "fingerprint": "70736267f07b2cfff4417db94c7c056effcbdf746028852ace29e60aebd1decc",
+  "task_id": "fin-02400-pri-h-L0",
+  "requested_model": "openai/gpt-6-luna",
+  "public_input": {
+    "model": "openai/gpt-6-luna",
+    "question": "Use the six document pages: the purchase order, two goods receipts, the main and split invoices, and the authorized amendment. For invoice INV-44808, reconcile every billed line to the PO price effective on the invoice date (including any authorized amendment). For both the authorized PO rate and the billed invoice rate, apply the line discount, then round the discounted unit price to the nearest USD cent using ROUND_HALF_UP (an exact half-cent rounds up). Compare those rounded unit rates. Multiply each positive difference by the combined billed quantity for that line, including linked split invoices, and sum the line overcharges. Do not offset an overcharge with an undercharge. What is the total merchandise overcharge in USD, excluding freight and tax? Return one amount to two decimal places. Accepted answer tolerance is $0.01. Answer as a USD amount to two decimal places.",
+    "response_instructions": "Solve the task using only the supplied question and image(s). You may reason before answering. End with FINAL ANSWER: followed by the requested scalar or a JSON array for a sequence. For a spatial reconstruction use the JSON array of placement objects specified in the question.",
+    "images": [
+      {
+        "path": "images/fin-02400-pri-h-L0/01_purchase_order.png",
+        "sha256": "1cd4bcafae3b98e430f109f7019f825f99ec682d5f2d333b97527fcd8d0d4201"
+      },
+      {
+        "path": "images/fin-02400-pri-h-L0/02_grn1.png",
+        "sha256": "a663de5ce5e297b36b7bd027ee7adc9ec50f0dc2377fad4660c333e3bd7c2b7f"
+      },
+      {
+        "path": "images/fin-02400-pri-h-L0/03_grn2.png",
+        "sha256": "6f3e8c148cb20816699d3c29c4aaa7e64ae0fcfdc9c44b26f8f44994756694fb"
+      },
+      {
+        "path": "images/fin-02400-pri-h-L0/04_invoice.png",
+        "sha256": "66e24f321c8f1ab9fda438c196727432ff442517c328319b0a1b24490e01e0b6"
+      },
+      {
+        "path": "images/fin-02400-pri-h-L0/05_invoice_sibling.png",
+        "sha256": "8a4b189c512cf87107e0d74d07a1acb0acdbed31ce32d926d4ad690722f970d6"
+      },
+      {
+        "path": "images/fin-02400-pri-h-L0/06_amendment.png",
+        "sha256": "8ebd8e6d2efe13b11fb10b857de86f1a0e9593e558b4555268938e184ee55d87"
+      }
+    ],
+    "settings": {
+      "temperature": 0,
+      "reasoning": {
+        "effort": "high"
+      },
+      "max_tokens": 64000
+    }
+  },
+  "complete": true,
+  "finish_reason": "stop",
+  "response": "FINAL ANSWER: $5.15",
+  "raw_response": {
+    "id": "gen-1794687557-ItXGRrUaIF7MagzLqxS5",
+    "object": "chat.completion",
+    "created": 1794687557,
+    "model": "openai/gpt-6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "FINAL ANSWER: $5.15",
+          "refusal": null,
+          "reasoning": "**Evaluating bill discrepancies**\n\nI'm examining the line rate bill discrepancies, and I've got a series of purchase orders to analyze. The first few have small differences in invoicing, mostly due to rounding adjustments or discounts. For example, one order shows a slight difference of $0.36, while another calculates to $3.92 due to discounts. Some don't show discrepancies at all. I need to pay close attention to these details and ensure I get this right!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Evaluating bill discrepancies**\n\nI'm examining the line rate bill discrepancies, and I've got a series of purchase orders to analyze. The first few have small differences in invoicing, mostly due to rounding adjustments or discounts. For example, one order shows a slight difference of $0.36, while another calculates to $3.92 due to discounts. Some don't show discrepancies at all. I need to pay close attention to these details and ensure I get this right!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "data": "gAAAAABq-MJMS03AVHOx44xV50SQYKyrC03cP7zbav5i52O3Giv_9cGualdv9kdKn1wxPdmgBKDTdIHv2nnzktYM5h6AvktPgtf_MoWqyyTa9MD4XEEZLtcrdQ9-92n0RMDIOzdtQHFkDd2ynUa98oB-zutwY01-6Hqy4zqt7qCTjciw-KZf3HVPFCl-DzEv7fjPge_XnL7MEo_i3Cx6ImUw-Yu-SVVC3OdaOFrOV_E4NRt3sU2rwNmN4O9r0QAwb4lsDbjlqe-lfAAcf_CQU3pwllbv1GltQDc1MvzQlgf6B36k9EXpb-0V_oQ2phHH-98816yg2cnPRVDtfKdBUUweKnUJY0XkzpnALN16o9SSPxpTWbpnx8ylDqh2z_Rwjskrmx-ga5X6_UwrPUt8FnU0muSXAlXoiEIquvyreDLFY5MbUDa_6pt8sIFD_td1NidaAZ6483yUdaBqpHh7kTfRBgdl6xXgKP1dvnHWnyLxPlh2BXvGnJnUFQfKWvIHj5LhTfAhA9-SOxy0SV5gAExlskuG_IylnoW7GHSVNt9034kQgzyD5Aw2SvKFWWYNky-JZy1s9b6VV9NZ6zAGpLnjewuThKv3BLxNOvHBAJEtQyF1J_CE5tpFeOeDFfduMia9sJEGHfR2_R_aac4YHdYoxlLKbGs4Hg8G3ltIpPs521JBLlJW3Yv_MTCRl1Te0ahnSgU1nYZBNCQixjXqkely-OD4KpUr-8CaVkSwe_uHvBfwk5xi3CADbZt0ioZHylRwYwpopm13dr4JUpZ1LJjQBW_pq369MRf7rhoLjMH3SRI2-eY3JhZj54Xfw6VcaDAD53nRUUxCX90jeWhh0IguBckBZljrFOv5xxNrfgO0855a_qzq8KciNqXMUNa4ODVBU-OiQQP9Hynbmz0y8AXxeYQmLqYC0LjuUuYgdC24ac6lb9zNnc5Vq7S_oOF9htTinIBpbNYcFEqAyXz8pPOO1AzJl-p9D5PnOGQ-QbTjUmw_BDvgQ7wE68KWYg_nFQTyN8W7V81k-QVw-8wCKrXs9efsKLYFVxIaPB5c-UqXMLBYCq7NUiVDOJw--74dBqt_fVUKwb0MtU9b1qmCSGFR9ga3GkU9RaWz8EhrATZaZsAaoANoimkSa0RXAr6PctCe4EYUdo3QdX2GmOGODDwmX19lHHdfaycL-XSNcN1Q5PWGwhCZ5N7F0Ju_Qjsij0Ml6I_mdl72sm1wQJzOIblOC-ldYqNyrBMBYaQ7Gs50XtKLstSOg_jOJmIRCcxQ7tBqFrtJhp2NYC32Z4hvVy1UvuCjUE_5cMhquNa2pkaOrKpIwraqVFE1G4IiFdcf4WSil1ly8eKev-H7ZPYLY_TL9C9ok__VIeWQV5TZm2lQHaY3Du-y2DakD2OGwwv4jg95mBVLwJKjmqHQsD35bQ8esI-wL3gBVAADaV8Gqxqt99mLmgaQqyZ9CKdtGWHLM99P_E_40wc6OdLx8re5vDyDHfWfg7YItGd7gWPeynbK_u5ntCwXDEYh1if2I4wBDyBqC7EbBivfsPzE2AA_TiycIrSRQ_8cObzna4CUUlfy7Sk0OyLpeKUptPSTf4GnvQCyfo_nf9e16vxMlQERwAO3S7UG3zKxp9yAbTpJdnkjYx1vA-8V4GzMV2rOYxy_xbmX1O_-o0HxHJaBp63NhX1Rd6NpBKRsiHYwuStR4z3RwGy9sCiWhkCBLmwoZVcTfsU-VwT0heH3legT1nrq9FUQ9E67kbkqT3ESRjChMgNEbTjFo-y5ZKyVGwbxVwB90ss-BzBeJR-uChoJSeRhXV7NctMtiiS7sj-ob_6c4yRjL8StopOaZwm3f6siznV4W7BjDd7u86slOXTP5shUWo5cHyr6v1-rPta9JSdBy_-yjPQpZNF3C1eeGD-TX0LQqHQ1ea9FgMNLL7B30zMKrAoZLOUsBZ023CYW0tkagQ86xEHZMGFYU9gFIwjsjR-eouF-tdAkuKJChh90bFINJXgORAygn26ibBtnTCkmldLYKLFyEvncfZv8Ch0tw1WNeiR1kqEehDBvyMFcc_Z2uqfoHr4uGDZURthGyC8FQF4b3nJYTb8BxUl7L8HpQ60ghUVHiLfkTF-oqC1oEK9aAhFfUX9i9C8EeTvDcArrozLunjz9p2YxUe-gt9kHyRp1SlTf3d-O6UnZA3p9eMnVe-Jtqv7pvhaaxiBWwrSqT2kEcfCWbxMFuR_mZZqr2pZRmJoKvYAYnw8Motkvd-gEDHXSEiVHMnap1bnRAvpry6iwu7k3Ceogoz1GXF7wZVjz5ZZKWw6VXzkHFBhJzPUcHIsbGUup1P1jeFkTHlRZjdFNMbrGE9iZGIGJkfl9TOd-c4Xtfgvi26sIYe8OCuoc5quPH22cILPPVPLV1By86S6BmbxVTWEf40Vv7BIasmMfx6mjM6qiQiBceBSbeI1pfKwAxZlwP40qJ5w0EJAY8t6x9hcl62EwC73sygbm80f59BdMCJ3MR6vgi4YneqAP7yO99Z9Nt7zqJrYTNuNH6Qg4fxLA78A9DhzV7rCqDXasYshLWk4lUeYbpBmI4UMoGObMczfEQ2WDkRvW4gcD6Q-Kmg_o7Y0dkPgq3yYhZwk2X3oT5BRcqYlwf8W1cfxziwmh-gabBEvNLQPl1b9I8c0MstRqWwPJ03zn8in1mJZezUZVk0symiJy5o4y0kJ7IgsCjfb0Dz4D2A0m7ES1cfd1rzicgjgdktDSC7icb6RvYdxRqwi3ided3Fx1epx_7uBLJrQ4AJTpOdQmt3lo9f6Jp0uWRADLm3wky21vVmMlK0X6Z2VTb4l_G25t4fU5U7aoaWyddXqD3wCRJSL1B-Sms_ICzKWdXUmlM1NNVJak4HNxNGz8VOt285T2D-rHQBoqlgqf-MSX4y8MmcrCMUjqoU1zO17L0p-kGGU-owLz5JLnu82SP68ym3HYTOywwZS5acwED_QvpKZjQ0opkWQv8WFLQd8E2axwDTV0QfRy2VqGzxcq0N-2wCIthnSh7-yevYXfG2O4Tpfp-iJ3f-Flbe3FuZVKWXiZioy8uEfXje_fR96-SqGFH7RcHQ1GVDeXR2YiPYoeIa4qiO4qw2xDCZDHJiWUzcm0G3qBEoOdYu6ULtSa_joChwVkMXrXAEoUjztXLTDgpzLNSw24E-cGlbMEqIdq9wTu2mFQrYgXdmGIwoRp4ZeIgbrCpuQB-JAoweWfRJHLB1fgN0WffRbUjeTb-9Rii-Cl5slP5IAZulUd4mzclaFiM7v0DI_gPQYQ3cskQRVML7Qza62YVQo4-orq-NffL6Z-eY7-5Pc2kkxOE5eJXDsBrtW8o3mg85rMm0OqzZWKonjX4gqrLCNijOnIePgjVj8StF-z6UL1dEa4d6p2MhD-vBAbMVPekOe3pmn7garq9_DtMh5i5nYBAxlq55R3-IySJfqn2EEG-eTj1wiXBkJZ6rWQJLd_dju8i7nVSfJurwYVrcAb89i1Y-CNrhCIugMajF4hCRXppOZu2gqhaHWnLDo5ITI2CSduM65lrhmQPAVjU_l80Eyp_Ir1-M8WFGueTa8wBZGDGoJYJ1mEqcSbXeNadVlH9wYIHwaqIuSGjhs3TH8a-nqfqsVN-6BYlDN6gxS54Fwkxnd4xgJnQ3qSej0BVhbsCp190acIEh_CPPT2LXjpuDN_yYCgwd2FX6iRBdFkvneOWCHDz30Q6biSfV-Uv_VrbKmg-nIgRMTNnH4EYgVq2Ls3Ien29VHdWECxmAgdGHc8zEkut0t65az1G3BLl9dk2_lkci1UjaTjk876sisFAkik9tGYt1VxcO18H3z1jKJ_gC_comVdqbmbqC86AmFSS1kXlVxpGaAUxb9GTHcBypH66DlnUPZxQaAFHvCrJz0DffhVaFwgx5oEDCyMJqmsv5UYkn-G7YFhigYOX0UDUm3iayxbpY6ZSL2mQyiJ2f_v480VfyXS9rswU-5AJs3ZPdAjUKt-gXOldLR3L7nBDv06DiE2PNnXsvvewkQfzgM73is_A_vWcDrcjs-xIEBbokfZUwS2EJ9nxIftZzm1lo9wSgHepNGIjxnSnMb_8HdMwLJbqMoT-WmuAVXAu2HFWKj55j5fX9GPSuh-kgV83XoUzB6ubsDPNSgc3kQktfxQayeDGhYEWVlUXkas30_1rgHsjwDUlplTF-EAMc3lJVWjuckknksa3kkzcQEB_gpgT9dlUVvJEAGRmr0N90a9-vCVg1rwZdHqBrXqEs1uBTwBYTn7rGlGZ-mGlgDU4aBzwt_MB0VSaIOoNwRyatOAPrh-dKdbJCn_Og6ov48UlDD547j2MX-ClZYuYhhjPmbvGsn9XmE8xBUVePFzrfiAKp7AVMbbj15ilytkUoqUe98GEuKdRIxNfLibXQ9Wtb3iVJ0VEx-PuUJsBPJOivWqDeA2bJH_jH1Ayf_pqiymCoAeFgPrSMDFuP--I2crZfht0xPeZBgyTAI8TPIfUh-MGdnf4fO4gZzw5KjyfVf7phbYUjXpE-RtQQJJP2lL81mBUre36EO72pO0UBLxet-Bk3w7JVSNNF6wo6JvfNhHNZS7zCbak46jtRT3yHrw8bS9EWsX7q9X25Mns5M4abRTalpF1uksAQTTZUMj3EBMRygS492qOEjF28mtRaIJpyKC5BZSmpdheyJXRaSiM-DG8-0JFBzTON5kIWXw8as-VaHxt9xB2H4wDqWqHkvHQay_t5QCgFo8xiU2GOoyyTcBJe1qKS0U11TqSxuevIQfMS748F_9hBZ5rcCOEryc2vZKYcVbCYraxatpp3ulFnHRb7CjFRaYdLLZGYOHqprGN1R0xv7-GsBInZQBiN0McP4t7THTFZyGzpLONyjM1JdvQ5OP8bvQ1-QEMQgh-51ovmI5YsjaHP_9ZZiYdlnLJr3c4m7_1B9oKtKv3N3z6D5kW_-sQrLiN0aoU5iEOvKYUk0paICbapNBgDOYj2myxR1SfLDEQT7KOewGJtMNeHQDW8ziDdkmD2OVoLx2MQeBb_X3KmQvO-1QbiTPG4BmxH-7BWzvwxbZyz-MBSkvWNPGZ7JL74MsWQApSRU6MosM-36tme9d2FxrrM3JRx-p5rvMWL6Uk7RYFLayVPsob7DMInamO2PkkOfKex_pT8K4zm3KBcP41Ilty0uyPGg-sf3-CtbceFtZjnmxyrkUQ7XFyzYF5O0A0d4XhTyHvInzgoKnVOCCM3fjqnB4mvhJPirgIQxUhkCFV0kFqyUsEpmr46ILYEd1raSOxR7i7HHKnJkN4Zyll0O4knUVB-ZtryZ3rh7hnBTsyRtMgAPH0PmLF3jbdAA-tYTA3LiNs7GknhH3TJIX0jvtnrBL_JpoAwv2wIllARnZ3DDt3isyTYbnlAawesD7uvju9WwwfSb0NM3sAf06b5J_r-6AEvroT08T8MGveyritrtFbV4UztCWcFBXHOymn_iswaHBTv8jqMFp0LvQq8t-WN7OfkXtpkGolaf8p_kvRZrDtUOUJgOOdt1jl8AF1MPlHF6kHfnw02gtwP8At36i4ISO3194ewTjQXkPb0VSsTUKUco1bynH0k-wCbAHQuOJB67CiGWVXSfI7JHImM9vTEsndFaoVgLh9awfxAmCVvQuZjYULj-qnYPaOSHgLw_oGmHOQZ36y9FcizUfC8vRT95s0-PItwNGf5w2caeAKPDnJQfZrLFkm1bVgniZdRhHRsRuKoRSPxrH4mMBg6rvT65ovEUXms3R6Ypxd4-29wCzGuLvT2BK7xeJtb1kPwG2_a26vMOuAOX73ebS2JWyTSmw5tUOE2Hc0R-0X2uLE0wfekahahb_BbTeK19lpZ6AbFdjdWHXh469K07TdS_PNXrOrkbb9YrNIicvot6JM_pUEE_Yco_I3lbO5kilpQ6CUcaUqOJjjTatqDfg6TnplZA-XMhDewARRXpKOb4sjnVh8C9nW2jRFZKaU0AsDZ_3P3mX1bE8LKFGKZ5OU6sAMIYEOQyumwjab_7YJCjEdvBW672Lp7xYCpg27mWclAHEruRFNeM9KkB5Z5sRYzPzkbU-_w0SYdCxOu1ED1M0pPr9R-9ElrllcXpzsCLFehfmoTAeibN1E2LieWKrNFAr_Fo36xexofu3xtexuUQyjBIddTIdNnkLbo4p5SSRe9Eko-OTLDB6jzoaQnM7UtcgoFydtVrabzBB0TPUXRBLM19m3yCVVnEVuwvfqMd1QgghVjB73PrEJf6H85nTr84Z26Lk5KQz1mZZ7tZElwpasSyZCV84ctRUJG5-m0ky2CL-Gbd-Gb8T0B2CXfp2ux0U8JNDzpTIcckzousZlDM2A8xKmPkgswCumWPwX5vYoK7CmzZXrYqaGRqZCWLZ6QEt-aYsFYNp_jdW3Z-NBNCODKdAQlP0mFzAbjVIAQrrsdzF0InmelQrxlC1m57xHF925i-jwhSh0RZSqMQzksov3mLo0UuFrp8mPTo090Uq8YolVspv9ieP1CpckRRWKGFpqieLwvYXqzEf-3L3GgkbkZcV3c5yMaVJhJ3lzbs0D23EDIQhtYyif7XJpLXFkpgDi-fOiNdbL8C58pGkkn1xvuoewIEvUYtZJl4r9UYobSez3bx1NjtCRCFlOH_Ew0RjqNqNV9DN7teI2Om7Fyh5mDBOapLG2clI7lrlR0kHrKHU4jCz6IaZ3_seZx87bLdWL_FC-wgsEaTUdwqAF79zZYk6MZ94j2spPTsOJ06CteJcgIVfjfEAtYVeNZZOmxLndxRTyfgMWI31MKyRdVUsR4eIqr2vpDLygw8oXgJar2V8iW3gQWW4gfeZB1zI6IBNiAElXE1zAknZojd8VstPOaITbnwskohZi0KEZa1QHKmrLrSAT-YQcFXBu7UtEsNkekVvzTGMUw_bVfDiUDL3jSvImivLDr2Koq1S2QGHL0Rd3Pc1OoDIzzUbFZMqGIT-dGbLAch-hGSquKfV_x4r0ieO8sYUB5aqT0lMeNIJeFf_eqU_2Pf-X9g0yBFXkanVdXKUJCtaJsPW7khDZTmycmyXrYYdASyl_-STKy_ZLj514GxT-v-VRKYKBJPzH8WFh7y1LMrO5YJGWEjHvAueln8-oMcqAji5ab_bWUxTL-SOkg==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LWx1bmEtMjAyNjA5MjJ8b3BlbmFpIn0",
+              "format": "openai-responses-v1",
+              "id": "rs_0f62aa47ec1ad4c0016af8c24806f087d1a4118779c4e6f1b4",
+              "index": 1
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Reconciling invoice details**\n\nI’m looking into invoice INV-44808 and the specifics around the billing and price adjustments. The effective rate changes on October 16, but since the invoice date is October 9, those amendments don’t apply retroactively. I need to check the quantities for the linked split invoices since they can get complicated. I calculated the differences and properly considered each line’s unit rate against the PO. The total positive difference comes to 5.15.**Formatting final answer**\n\nI need to ensure that I'm providing the answer in the exact format requested. Specifically, it should be labeled as \"FINAL ANSWER:\" followed by the amount in USD. It's important to stick to the specified format to avoid any confusion. I’ll double-check the number to make sure everything is accurate and clearly presented in that format. I'll make it straightforward for the user to see the final result easily!",
+              "format": "openai-responses-v1",
+              "index": 2
+            },
+            {
+              "type": "reasoning.encrypted",
+              "data": "gAAAAABq-MJPBFX28VpNGKiBvMjhAnwZkG8tnNIYBmLxSTx_rDYSByr_r3GJ4bTdN9kehBq77EvBtNvkxsCiPtPCoMks6WVcTQ4MS0AjmFD4IMvIUGzZXH2VxdhNShyHCIg6Uuzioqc6p9eDFr0CbRmhB3NLxKBDmmHqF0LhXVG5jl-I9Oj1-MS4RD_c3TKVrFcOJEcWXKZ1lblo_kl3KsTbcrue-9ffzqw8YQCzu1lYKz17FbBBCdBI20xXYtVNHoXz-DePZwnZOaKVHTsdVNFwQ6fBO_fMxgMPM-kmB2pDURTjtzviAWEr3P7up24z6yHMkUH5V-aI9uWYP00l2NIHABoeCne8J6_0sm8_TYpLGgQrXEThFAoiu1DVaD1Q32GJvc0LMCP8l3zYSCzPW8cPOii1NatJiGAIb9_ZATeA7Br50qxI4vHKABNKe1LMg91_-9_vJiQeZdKB7kExZO2A8XBaATaYVMbHiMRJtS_nBoCvwkHe5fkeaN9WLExbqVutNZ6ZoUTGNq7fGhva8GQvbGCgiDXBP6aMT43OnWtjgwlFWiLSOoF-Dylhvr5cPQaZErTdGv6MeW7aFV8qGKIPXGoOYWQruJwPaUWcLHi5OYSPPID976hL62wq6hnl3vK74zcX-v2l_iMuYSCAtczEnCffbtkesbFwIJl4AOrXZic5nPqzRO8amTdEKulEESlcIW6_Buc3tpxeoBrxIq2bnohAc7XN00qdjRFDAt85fD6pgUQQFBY5m3weZU8AjBFEBUyXD6I8I6_qmUqHNE2YFGiJbVc3tFb8JnmVwKttYJsqly43c36bugzrxtGSxKwEhehzfdVatrsSOeKUPfvkUTrAku_MkdODJBD3hj3h2W2R-Waadvu84xJPH45uw37rJH6osHcyFA0gLpAp77sAOQEn4Oy2f1lBCodpgasIRpYHDRSwVnnl2Hy25z1B8aV-VlN7NqAE4mygPNlgcjlVpSKPn0vpBmAnh1dr1mquJdl3-Hd6MfBkOSshxDSoaf6vcqgXcVd0feZTkLeZF1r1S06nB64pOsXITvO2_SE9JrIM3Jeng2WPC6OsQgLdagqNpSs3sL_OyKhL3hZIkWHpWiGChm4QU1CO6eqh3aiv6b1VOrhcDGWwXhEKaH6dXu_VYAFrDLizmfZDPIKMiMKTV5i7vU0yllzHfnc9bEEgnqPZH9f5JwC4dfWh5bToKq1j_3IoKSYgku7AmNs6-EunGq0umF667WLlyUhAAWHMonSRQwh7RcJtG-4NXZcNGNnrTJLjq4GWTmr5_lS0RoBKoPtfZWa2U-_wsgf1uhkkGGsWnMs9-EbzMiaxrvWP09HY9YU9rNpvnNpayKea_MtZZh4iN-fvXKkgxwRD-jKj-T_eTZa23R--cs9z4PbP4ZYBtishS3WxrLSPn3Stjylo_gjEcSE1bTvxs98f7zhtT1c9Yt2AXrBSfZbosdo_iQIhiNbUP9sAcy5rRX_J-Fg3mDtv29F5mEV5hp_4_HGiAiB_BBAgbRgID24bl3MXvfXvM_AwHoBZI53dnOpX6-NGALi-INJtt9uZzpdUzJXABo_QVEoUJfvttpJSVPevV6zBh4sfocJGJZem7Ie__IQvO5pm7QtQa3iacDiaD2PANboKMEaWhIHkVtO8RTsgCT1WER6uZiZUMeKrAt9Gt6EAI2lT8O952AIL5buW47z9586wWYNXzp9Cm8LdeguF0gpxXxq4MnQiDs_ych_Ru50gvTfVuWGg1uR_AdX_GeRoR6YWAJfs85hJ3QJDnbdAfSFQB5_O4OTN3sylv6nm2GZKKJWa0ZzdC_agIgg3e0myXU8ibBy5vXkAlqdAbfmGjAnNWfM6cKjMWIeoUaUPg3xTu3ylRwfXC-ALdAhOG_MjwGai6mPeoLn-NQivqN_-MVWAq4E69cV1cF6b3SasJKwsNmrFwJU-3n2emy46N9_TRUDbaZUJiFiME5XnxOZNS132HOnmIXOfDF5R6vCTn-BidBqz0gc0w32DegdeRFU7hXK4bJNpMlcD9Bst9gj4hrTn1zaGHx3hIi9Amp9O5FJVREqANw4c2H4sI5wHm8ItKhc14bnUR_yobG2zcmHctVnCkia33yN87moDIQs6Ce9z4Xbcc41Dv59CositislR_R4d9OByqAx1fIS-SwNemm7vjciuasxgadjzHeH-B_7MpbpVmTFxedhZs_uUT3oSTyR0eaHLUR1ihxYoj8NQFx7GzIUQJyDlW0Yu7CCGCqVykyta4rODpASH4XDZhQyoyzQpd1l_qLqD62bvHx-nrejMyyQfZhZz1jLnxQoSC8uP2Z52i7aChDh2Tm5ek0FfhdMzWO11KDlnRpnF8RWhREN2lNvfpALh2BpnlhC9rrQUXNgpC9ukzm7Sm6J7mwQVGWBypuBV-s8QUhQL718uU-b6FxJS79jZjrABnupDT9Yd-7B5pj6YWmV2Rp9Qavmx4drSII63n5VtiDEKNMeyb7IqVIGdUqt0aHx9CiFJMVQykvsEKW8ymoBSThAXdIIoM24BjyBBtIh2YfL2YN1pVXyGwCGpoElMIdM3YiWkZKT863kuSmzaR2OxixQ1S7pApdM8576MQuJopksNIoeYThRxISIywAsaIxmmoFj9MDZxp9ZzhQWm-KIVS3fK2YFLVD4AcMfdMhGNZV6OTpBZ-YwiFxvE1ijrPfzt3HNkoeY0t2e26hykJBcZ6UMSBgjMw2nFxhIUmidreFuIdtNzzpVVKCZcgXZevZMtvJ2-egYZ9a6-NonbcNKMz6DFOzsisS_IkPaf9F6xXBK0Wb7RoOW78Gdv_UYeA4SQVrrsOVjM7l4kf-UxSuUEA6mxdgth1j1jwVVjoyBE_C2wKwWiYuDYXvNh1R3wKcl58Uo1FLxHD1hP6I_yhZheZxBs0kiLLt_sbiyVR5onr9AzqKEx-A5DPlAkVuK6S-B7XpPb5YcyO9eAPC5dQUocWHVx2w-yjx-1vtqOlZSdIYb_hBN3QDP-S3pcn0cTqYwG_OUYODnSOpEEgYYHwWczsI9Fun8zk1mXgQGhZc3kODpSrR2psuK1onO3CZZlz8HsAYiyezusiMRVQj2y_LdVICA9I5iiACCW-4k8XDuBb7UzJny2XLtcvjbSLBmkGDzJa8Dv4tuZngFGxy7KwLNoXns8Lgy48wbhU0_qV6i5PpcPDiVoeAAKcDatEjKdEgvy5oBwkj8jBwhyjhQTnxc_nDvXhKDnjVkClKpg3FpdQsAzS4cMDBHiubK9cOOq5cjtmkKAFyCduh7raLcanXeAY0FCAS335M9OAtWYNsOpFKkgbD5UfeuYQyXy4sFuP0CHA2OshLxJ-fA3V9w0HVXoGuOLw_3H1b_M0oFL8Sk3AN8sfzpbV7VDWgEoqXBXWCIICakV2gKYIz2S1_uex-MNoV3TC8j4iN9XzTOp5aL5lHuKyYPS9vmJJtlFQy2_dJmiuiM0bOVIPP7o21ugmY-O3Z1hjnly9OLsN8Lf0g2ZiQMo-6BU4dxNEEwuECD-k18Q-8fSAvOZA_QxebufoZmczHiszuccolIMDiTbQD1QAtRmIP5uPGgjg2SYiYPFexYkaAiy46tsGp42QcJB8fs_6rt3zafdGgKSdXOX_wOk_UVtK536hCFXk0j-9I3mIh5k4BKaoD4MyzUNOBUWnesDD3kGa7b3xajRRjvN37xQ9Hqffw1v3qtOKZBH8zFlEs9m3vgWxIih0X66rYS_IYL6a08MLe7qMNEvVoFD3GshlWXzTq9Gqdsy6KH6RGcrMZE-YH8PMYYNlP5M1BsWo8t9wlWRXhTSXFto8gSQDwnA4M-OM5Xy1OvtPdlps78njT3Hfi3zb0fqMwyCrJeuTBTQpIhZ65NyGA86U8aG2fYcf9rNCb-P9YGkvjtwZnspuFlrjPG869F99C2s6vhEP2Vcbn9whTFLt3xwe_tvS2H6o9uq8G_dLSYYBjUVXq8m4GkHJ1H8A62ybIPLsuM_Xgx_MisHBojG2nKHgxVni9gtaQVX-Q6S6rrAWtoBCZNLYdP5G4Dal0NyCQnPsgPoPNeKaeMgFBqJWvacPND8ZGyfKez3667KnIcph4Fj7itRqZxhFdLlSKthJwya1HsDlIYI8rgnIOBlK6XhrRR_x-XHPKlAeLst21IgUOTgu_BCTO5m6A18NnneNY0HrhTNlQBm3GWoMYBfEBdUDtMTANVWgGYLHo6diMJyBxwyTifrwqOAfcFCIvvowHqnOLFKHUkDfUJUfPFAY3QfoDwjYcS9bSOQORCVJ1j-Y3HrcGkp3V2_lEF4g-b6FKJsTdIur0y-wXgL1SxuPvKJGlcGxEYZB2bhM-EtmJj1euaTJLr7bOCkR_pGay6zY3oOoJ8g8iK72RI91z3_zpOO6oFJsaLTKmQC6dyUHWcBhIbXAv9ZZ6seRTLQethLw10OmmLqWntF6gVyH3dGvXmKz_SMCJj_FWgRv9andUrObZTp3K_mPz2HI6v9mq1gh1Y-hJWESiLXS3_rOYGY8Q8noZQMSeqjbrekBUfz6MiultkCqDfhECzOu92CzeZX2w8IRPUcA-iDt6RgheiVK6dj1oVsU0deih9W4iHwU0KWoaMVW_odlnUlTVk0j4kMyCNyVNMa5KnH2G69zZWx3OjTCSoEUrm4AgH68XbrWwojlv0HFNOdOd64d5MBCEBVrYebFI2gGXlIUtnZBXW7dex5maChRrH6b_-TnOpNZeAKTsMJECrm7jRK6cM5CakEs8k-21XIC0C0Er4k-riGYCqvzF-CBD2RSQGQVdCFoEtNvLLTuEkx.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LWx1bmEtMjAyNjA5MjJ8b3BlbmFpIn0",
+              "format": "openai-responses-v1",
+              "id": "rs_0f62aa47ec1ad4c0016af8c24cc22487d181f1e53f6ea326d9",
+              "index": 3
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27969,
+      "completion_tokens": 793,
+      "total_tokens": 28762,
+      "cost": 0.00389255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 27966,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00389255,
+        "upstream_inference_prompt_cost": 0.00349605,
+        "upstream_inference_completions_cost": 0.0003965
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 779,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "attempts": [],
+  "wall_seconds": 11.297
+}

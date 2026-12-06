@@ -1,0 +1,52 @@
+{
+  "team": "Team 6",
+  "stage": "eight-task evaluated partial submission",
+  "reported_tasks": 8,
+  "required_final_tasks": 10,
+  "remaining_valid_tasks": 2,
+  "supplementary_pcb_handoff_included": true,
+  "pcb_status": "generator and independent validation source missing; not counted as an accepted task",
+  "model_evaluation": {
+    "models": [
+      "anthropic/claude-haiku-5.5",
+      "openai/gpt-6-luna"
+    ],
+    "temperature": 0,
+    "reasoning_effort": "high",
+    "max_tokens": 64000,
+    "complete_rows": 16,
+    "all_finish_reason_stop": true,
+    "scores": {
+      "anthropic/claude-haiku-5.5": "4/8",
+      "openai/gpt-6-luna": "4/8"
+    }
+  },
+  "pcb_diagnostic": {
+    "task_id": "pcb_03",
+    "complete_responses": 2,
+    "scored": false
+  },
+  "ready_for_full_ten_task_submission": false,
+  "pending": [
+    "Obtain and integrate missing PCB source",
+    "Add one further valid task",
+    "Evaluate and review added tasks using the same settings",
+    "Complete human contributor names"
+  ],
+  "validation": {
+    "tasks_passed": 8,
+    "original_seven_fingerprints_unchanged": true,
+    "offline_scoring_cases_passed": 48,
+    "docker_reproduction": "all eight fingerprints matched",
+    "fresh_end_to_end_docker": "generated, validated, evaluated both models and scored successfully"
+  },
+  "format_checker": {
+    "failures": 0,
+    "warnings": 2,
+    "passes": 32,
+    "notes": [
+      "8 accepted tasks rather than10",
+      "CSV and JSONL both supplied; checker verified identical rows"
+    ]
+  }
+}

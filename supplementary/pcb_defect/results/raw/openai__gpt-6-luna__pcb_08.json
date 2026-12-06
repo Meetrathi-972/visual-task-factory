@@ -1,0 +1,90 @@
+{
+ "status": "ok",
+ "response": "R1 is marked 472 (4.7 k\u03a9) and R2 is marked 563 (56 k\u03a9), matching the BOM. R3 is marked 471 (470 \u03a9), but the BOM specifies 470 k\u03a9.\n\nFINAL ANSWER: R3",
+ "finish_reason": "stop",
+ "error": "",
+ "usage": {
+  "prompt_tokens": 2865,
+  "completion_tokens": 142,
+  "total_tokens": 3007,
+  "cost": 9.992e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2862,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.992e-05,
+   "upstream_inference_prompt_cost": 2.892e-05,
+   "upstream_inference_completions_cost": 7.1e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 82,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "raw": {
+  "id": "gen-1794686172-MYiMP66tKvmyfoAJ7PbA",
+  "object": "chat.completion",
+  "created": 1794686172,
+  "model": "openai/gpt-6-luna",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "R1 is marked 472 (4.7 k\u03a9) and R2 is marked 563 (56 k\u03a9), matching the BOM. R3 is marked 471 (470 \u03a9), but the BOM specifies 470 k\u03a9.\n\nFINAL ANSWER: R3",
+     "refusal": null,
+     "reasoning": "**Identifying resistor values**\n\nI need to identify the resistor markings compared to the Bill of Materials (BOM). The visible code for R1 is 472, which indicates 4.7k, and that checks out. For R2, the code is 563, meaning 56k, which is also correct. R3 is marked 471, suggesting 470 ohm, but the BOM lists it as 470k. The EIA code for 470k is 474. So, I need to clarify that R3 is the final one to confirm.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Identifying resistor values**\n\nI need to identify the resistor markings compared to the Bill of Materials (BOM). The visible code for R1 is 472, which indicates 4.7k, and that checks out. For R2, the code is 563, meaning 56k, which is also correct. R3 is marked 471, suggesting 470 ohm, but the BOM lists it as 470k. The EIA code for 470k is 474. So, I need to clarify that R3 is the final one to confirm.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "data": "gAAAAABq-LzfVfLvU1r7pcPrL7EPxpvt6Ej69UjttBCqCmF0VRWFh71YIDMJHjx1Yx24C4ZvYGKrvYhCLJQW5jCAeAd7hDtQJunoT_ntL3U_b7BjPCwC0dIFFvhelnC9S1XuxpEnkPKGl_1FWzOENgEAmR3JFrPBhtGoMIdiQGjfGITrvLzcRvyAHehilFcS7lLE7Ht8MDpGYNT2WNgRFfkf3H9zdy1mZsgkLw2EFnui3flVBGNSnHm0OKo9pBkHwO7ZLwwqXAiwn52cIb3zdDsiQ9JpeVcvuOnQN9hl2rAysGbhJ_T--bee6sYkXNxiU6AB2VphmFDTG8Kuwy8ITKW0kH0AZnQb9PxgUk7r7YQMF7J0q_6u1VsenSrxjpWCaZhrprRnD_Xxyb-XlTJA5cDRlWM9HzcHPdo8g2zr94QRL3GDIlL2Mc5ODCA6Bc6SmHEjoFBoLDQbK-nh7rAI2QkkvHOS6J4DywhjOXSBAmjB2bsyleWjdfK0WPoWD40amWa1h_Vykz3NqkaFKxgQrDUajpLT1bz_Xssl1Q9VmN9WcK3KiGK75Ngg3_YoPuDBmcASRpys2HFOK5KsnR0uA_xpvig4VGusDLWUChCdZ0kzQjgM6BV6kaRwa85ttwq8WL5SyRARoeozCxdT3t6rGl1kCovpYAAJzBeNbdRXz4khk5tij1PD2bbt0UlH9cpdzHGZX3RYBWfSFFF5FrGsBp-AwIW6PEsUA9CpuiR_lmgODGnEW9rKelBesApzVWy99YyeezZn4AHIa-9A35SHVUSlYYwdkMqkFYDZDgJeJkg7En7c2Lgu-OBfZD_cZh1-FPJINh15z5sMcSIV5nhODkMnY8n2pHxcaf3vAUGgITwrCjj6XZih1n7X7TeSC6brHLgkuVI85QFzdjk_Xj9M89svb9QcALpJUVkepFuBHdzuwro54_85f3wphhrIy58FGVh0GiLjNXkDlUzwrJYyHY1yEQpxi5g2QJ4DXadF-3ZN5xd7_eBaNyT_UmvdsaHDNA0NSpDb6mgW6jx-N2rQVf_dKagg0Q-Gchip3ZykpWisWrQVVjCaxKO5Ihj_Hi7Z6gLoopzDgMlFNo-QaoRCTBCLR6FlP4ul0VN4xXDPW_kJenyL0X5LevCP9ksbLy30QV1i0meyGQzGNvR4xFg1ST6Ag4ssYadfdvVjUMVzU9M0YAluu7lea-ajI6OShPF8WZpo9EWkGaQtM1-VHRs_27eHPzGxkpavck6E7LpkdNoqH-zyVSCDKH847q0e0H5MbTOsfFH9StLDDkH1LVZZX8MkYQyfELES_E4GsfJc2RV1up7awO03WlqkvnpIE-ILUktSXLw7aQHSoYMuSmmP4XY8jsLvFdK0nzA2WDjIBzfROwferh62sG6kIWD_Tne1hqSlRTs4yIh38NjvrQ4nm0t9YFyWDCl0tVpMYOn_VtZdosKO8D6aFEcjXyhkJ1hGnzHPgc97-05qGL5AXOOj_k5Whea863EvZIfWm9ueKMHVKhBWejPNBGz9uWhbtDkbnWzqs1ywkbql53iwJGpcnhqyEnGfnt02L-jKCEh3HDQKsOcSC1ZNH5pSh-st6-oNeWYNR72hz4wnzf_bNZkw78eY1Vf2We3GB9_544Trs8zQM5S9GTouh0lmeUEpFyR56wtUZLbkEwLya1udmuaUaXCf9XW2wksvCnPAaKIhbZK8lAOwtE6U29TP5QcQOEJJc91k1Oj1muf-tUnGeilI8Me-3VkCCMJIze7_Gc9aK3dizR-V4Gdk8kWVSiXGJONd-vgG0B7qFQfM8IpcdLyvtP7Cy70U8c3HJgEA08fa0gu3yjjHBfCzM7_4b9K4EnX8rB131NOI0ZvrLCD9KLgb2yjBaEV7e_w5oMfcEWkR7IexJx_ZZ3CR_aqjguPRZKsuIH6akQqGFWA9dF0gNaxD_QJqjvQQkW9w_g8LS_uurXsnhUDkCZUrT9CRAfP7pHO8yeFOso86UGRwQm0bjpc1Dc-okXnclBpqT88tmfYJGaILVJwwwIgq2dxuu2PXpCN4omKNx5LalI0Uh8ee_TZdZ71AplvxC1uHf-8RX8wm4HWIs_veR3dOmywrkwbVSwHAaY_PRsPXtIFJtrFTnVwVR3SwvE8yA9rCdfAZY-sioLhGQKaBjzPST-xEoB93KKXRrGQU-kkBRTQJkkbqqjRitaL2R2gLcn7z3hf75NZuAWPdx6q3-visF2E_1ceLvFlp_fDiMvBY3Aq2pQquHE9ES9RhVsxd9sQEzMJCCiZzmQ8aFIlxwTXeA0W2ow9jQgkIx-vXfksklEC8mfFkPu05cyW5h1FnAZIZrw6TFQDCXOhFGb6kMlAQxwmOqfqbCKNoc8YyXRW7i1YAliAxJlZ71Op-1BISqsNcDIC8kVRlQjSrAxSfqd9Qf0hxuGUFxDPMfnSer3LWtwcG2Bz_53178oosx5PEaNwWQCO2shnR39yQoNTbxs9mPv4UMqKKqyP-GOfYEgMVtYcME9lolWBRJFAB1JOI7pzEYghu5ZyZSMQp3Wt7GpTAzPLFgdyiPvf5kKBhbqLgnCPmoXslJjphxrKi6rD0yRrZJs13m073HpD4sVkhXYNexUthd6uItQAoB_moOYDP1RWw.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LWx1bmEtMjAyNjA5MjJ8b3BlbmFpIn0",
+       "format": "openai-responses-v1",
+       "id": "rs_06f3b29daaa1b63e016af8bcdd58f887d18ab8427c1cd61840",
+       "index": 1
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 2865,
+   "completion_tokens": 142,
+   "total_tokens": 3007,
+   "cost": 9.992e-05,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 2862,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 9.992e-05,
+    "upstream_inference_prompt_cost": 2.892e-05,
+    "upstream_inference_completions_cost": 7.1e-05
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 82,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+  "fingerprint": "120f60ca065fe9d47acc1abb10934eb97350a62161f596ff30db3c34df9ffa7d",
+  "task_id": "akhil_brain_p306_spike",
+  "requested_model": "anthropic/claude-haiku-5.5",
+  "public_input": {
+    "model": "anthropic/claude-haiku-5.5",
+    "question": "This EEG page uses a longitudinal bipolar montage: each channel shows the first electrode minus the second, and negative is drawn upward. One focal sharp wave appears on this page (ignore the eye blink in the frontopolar channels). A sharp wave that deflects in opposite directions in two neighbouring channels of the same chain (a phase reversal) is located at the electrode those two channels share. At which electrode is the sharp wave located?",
+    "response_instructions": "Solve the task using only the supplied question and image(s). You may reason before answering. End with FINAL ANSWER: followed by the requested scalar or a JSON array for a sequence. For a spatial reconstruction use the JSON array of placement objects specified in the question.",
+    "images": [
+      {
+        "path": "images/akhil_brain_p306_spike.png",
+        "sha256": "85736f3003a9c35235ea0b1cda2660dc66d457274eee84a96d1b680f7b5fa70f"
+      }
+    ],
+    "settings": {
+      "temperature": 0,
+      "reasoning": {
+        "effort": "high"
+      },
+      "max_tokens": 64000
+    }
+  },
+  "complete": true,
+  "finish_reason": "stop",
+  "response": "The sharp wave is located at **Cz**. It is most clearly seen in the midline chain at about 23:07:44.5. Fz-Cz deflects downward there, and Cz-Pz shows a small upward deflection at the same time, so the two channels are opposite in polarity and share Cz. The Cz-Pz deflection is small and hard to read at this resolution, so this rests on a close reading of the trace. The other frontal channels (Fp1-F3/F3-C3, Fp1-F7/F7-T3, Fp2-F4/F4-C4, Fp2-F8/F8-T4) all deflect in the same direction within each chain, so they do not show a phase reversal.\n\nFINAL ANSWER: Cz",
+  "raw_response": {
+    "id": "gen-1794687488-1p0Wi5KQ7TcrCHhmt6OB",
+    "object": "chat.completion",
+    "created": 1794687488,
+    "model": "anthropic/claude-haiku-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "The sharp wave is located at **Cz**. It is most clearly seen in the midline chain at about 23:07:44.5. Fz-Cz deflects downward there, and Cz-Pz shows a small upward deflection at the same time, so the two channels are opposite in polarity and share Cz. The Cz-Pz deflection is small and hard to read at this resolution, so this rests on a close reading of the trace. The other frontal channels (Fp1-F3/F3-C3, Fp1-F7/F7-T3, Fp2-F4/F4-C4, Fp2-F8/F8-T4) all deflect in the same direction within each chain, so they do not show a phase reversal.\n\nFINAL ANSWER: Cz",
+          "refusal": null,
+          "reasoning": "I'm scanning the EEG page for the focal sharp wave, which seems to show up near 23:07:44.5 across several frontal and temporal channels. I'm starting to narrow down candidates in the Fp2 chain, where F4 and F8 both dip downward around x≈600–610 before rising again.\n\nI'm checking whether the F3 deflection at about 610 holds up against the F3-C3 chain, but both channels dip the same way there, so that's not a phase reversal. The same pattern repeats across the Fp1-F7/F7-T3 and Fp2-F4/F4-C4 pairs, all deflecting downward together, so I need to look for an opposite-polarity pair somewhere else.\n\nI'm checking the Fp1-F3 chain for a biphasic shape, going down near x≈580 and back up by x≈665. F3-C3 seems to dip and recover too, so I'm weighing which chains show a reversal and which just repeat the same downward direction.\n\nThe F7-T3 deflection is down too, so that pair doesn't show a reversal at F7 the way a source there would predict. Fp2-F4/F4-C4 and Fp2-F8/F8-T4 both run downward throughout, and Fp1-F3/F3-C3 match as well. Fz-Cz dips down near 693, so the whole set so far points the same way, and I still need an opposite-polarity pair elsewhere.\n\nI'm checking the parallel chains on the midline and temporal side, where Cz-Pz shows nothing clear. Every frontal chain I've traced so far deflects downward together, so none of them shows the opposite polarity I need. I still need to find where the chain flips direction, and I'm wondering whether the answer sits in the T3-T5 region instead.\n\nI'm working through which chain could show the opposite polarity, checking the Fp2-F4 and F4-C4 pair, where both channels dip downward together. That leaves me still looking for a reversal somewhere else.\n\nI'm weighing whether Cz-Pz shows an upward swing near the same spot as the Fz-Cz dip, which would make that pair the opposite polarity I need.\n\nI'm checking whether Cz-Pz shows a small upward bump near the same spot where Fz-Cz dips down, since opposite deflections across those two channels would point to a phase reversal at Cz.\n\nI'm checking whether Cz-Pz shows a slight upward deflection near x≈600–620, the same spot where Fz-Cz dips down, which would fit a reversal with Cz as the active electrode.\n\nI've settled on Cz as the answer, since Fz-Cz dips down while Cz-Pz deflects up at the same spot, which fits a phase reversal at Cz.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm scanning the EEG page for the focal sharp wave, which seems to show up near 23:07:44.5 across several frontal and temporal channels. I'm starting to narrow down candidates in the Fp2 chain, where F4 and F8 both dip downward around x≈600–610 before rising again.\n\nI'm checking whether the F3 deflection at about 610 holds up against the F3-C3 chain, but both channels dip the same way there, so that's not a phase reversal. The same pattern repeats across the Fp1-F7/F7-T3 and Fp2-F4/F4-C4 pairs, all deflecting downward together, so I need to look for an opposite-polarity pair somewhere else.\n\nI'm checking the Fp1-F3 chain for a biphasic shape, going down near x≈580 and back up by x≈665. F3-C3 seems to dip and recover too, so I'm weighing which chains show a reversal and which just repeat the same downward direction.\n\nThe F7-T3 deflection is down too, so that pair doesn't show a reversal at F7 the way a source there would predict. Fp2-F4/F4-C4 and Fp2-F8/F8-T4 both run downward throughout, and Fp1-F3/F3-C3 match as well. Fz-Cz dips down near 693, so the whole set so far points the same way, and I still need an opposite-polarity pair elsewhere.\n\nI'm checking the parallel chains on the midline and temporal side, where Cz-Pz shows nothing clear. Every frontal chain I've traced so far deflects downward together, so none of them shows the opposite polarity I need. I still need to find where the chain flips direction, and I'm wondering whether the answer sits in the T3-T5 region instead.\n\nI'm working through which chain could show the opposite polarity, checking the Fp2-F4 and F4-C4 pair, where both channels dip downward together. That leaves me still looking for a reversal somewhere else.\n\nI'm weighing whether Cz-Pz shows an upward swing near the same spot as the Fz-Cz dip, which would make that pair the opposite polarity I need.\n\nI'm checking whether Cz-Pz shows a small upward bump near the same spot where Fz-Cz dips down, since opposite deflections across those two channels would point to a phase reversal at Cz.\n\nI'm checking whether Cz-Pz shows a slight upward deflection near x≈600–620, the same spot where Fz-Cz dips down, which would fit a reversal with Cz as the active electrode.\n\nI've settled on Cz as the answer, since Fz-Cz dips down while Cz-Pz deflects up at the same spot, which fits a phase reversal at Cz.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0,
+              "signature": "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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1oYWlrdS01LjUtMjAyNjEwMDd8Y2xhdWRlLW9uLWF3cyJ9"
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3809,
+      "completion_tokens": 2650,
+      "total_tokens": 6459,
+      "cost": 0.0017059,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0017059,
+        "upstream_inference_prompt_cost": 0.0003809,
+        "upstream_inference_completions_cost": 0.001325
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2411,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "attempts": [],
+  "wall_seconds": 14.203
+}

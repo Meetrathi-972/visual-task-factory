@@ -1,0 +1,84 @@
+{
+ "status": "ok",
+ "response": "The resistors are marked with EIA three-digit codes: the first two digits are significant figures and the third is the power-of-ten multiplier.\n\n- **R1** (BOM 4.7k) should read 472 (47 \u00d7 10\u00b2 = 4.7 k\u03a9). The marking reads \"472\", so it matches.\n- **R2** (BOM 56k) should read 563 (56 \u00d7 10\u00b3 = 56 k\u03a9). The marking reads \"563\", so it matches.\n- **R3** (BOM 470k) should read 474 (47 \u00d7 10\u2074 = 470 k\u03a9). The marking reads \"471\", which is 470 \u03a9, so it does not match.\n\nFINAL ANSWER: R3",
+ "finish_reason": "stop",
+ "error": "",
+ "usage": {
+  "prompt_tokens": 3139,
+  "completion_tokens": 394,
+  "total_tokens": 3533,
+  "cost": 0.0005109,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005109,
+   "upstream_inference_prompt_cost": 0.0003139,
+   "upstream_inference_completions_cost": 0.000197
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 173,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "raw": {
+  "id": "gen-1794686160-rPpkgTVIP3PyugMKMtac",
+  "object": "chat.completion",
+  "created": 1794686160,
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Claude Platform on AWS",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "end_turn",
+    "message": {
+     "role": "assistant",
+     "content": "The resistors are marked with EIA three-digit codes: the first two digits are significant figures and the third is the power-of-ten multiplier.\n\n- **R1** (BOM 4.7k) should read 472 (47 \u00d7 10\u00b2 = 4.7 k\u03a9). The marking reads \"472\", so it matches.\n- **R2** (BOM 56k) should read 563 (56 \u00d7 10\u00b3 = 56 k\u03a9). The marking reads \"563\", so it matches.\n- **R3** (BOM 470k) should read 474 (47 \u00d7 10\u2074 = 470 k\u03a9). The marking reads \"471\", which is 470 \u03a9, so it does not match.\n\nFINAL ANSWER: R3",
+     "refusal": null,
+     "reasoning": "I'm checking the three resistor color codes against the image. R1 (4.7k, code 472) and R2 (56k, code 563) match what's printed. R3 is meant to be 470k, which should read 474, but the image shows 471, which would mean 470 ohms, so that one doesn't match. I also want to confirm the R1 label, since its \"472\" is rotated and hard to read cleanly.\n\nI'm settling on R3 as the mismatch, since its printed \"471\" would mean 470 ohms rather than the 470k it should be.\n\n",
+     "reasoning_details": [
+      {
+       "type": "reasoning.text",
+       "text": "I'm checking the three resistor color codes against the image. R1 (4.7k, code 472) and R2 (56k, code 563) match what's printed. R3 is meant to be 470k, which should read 474, but the image shows 471, which would mean 470 ohms, so that one doesn't match. I also want to confirm the R1 label, since its \"472\" is rotated and hard to read cleanly.\n\nI'm settling on R3 as the mismatch, since its printed \"471\" would mean 470 ohms rather than the 470k it should be.\n\n",
+       "format": "anthropic-claude-v1",
+       "index": 0,
+       "signature": "CAQSxwcKEAgTGAI4AUIIdGhpbmtpbmcSDHLxt/NKJt73dm6laRoMs7Zd++Zq9TMvCs9BIjC6ha0YivVh9SGGWV/YcA+iojLoshXWVRXmqquC5xXnwSt6G6Ov+0JcFm1xYXeGOdMq5AZ1mcG4rGXDHP+H1PzKrhVGGpo/DxwPRRjVE6q5wcvlghcK5JhlKQkppzSTzntj/zOMaHEG1wVlLq2ksbRw9X4s+hMRjJq/cF6iTlf2ixx/P6bF5Nk21ksbK13LCGYqVANkMXc3gle5Q111FGAgGQBfQ9YtAClT30shsliTCtvEVWrFAY+z+61d+zzpQQtfkUx2pw8lh9QAFNS0pKqzAKV2H9cFoxtDIM0k4C//8/MEWiH8UdlGfzogFcXJL2Hvn5nZ63LD34hT+ZxBjrsio2ONob4XXhBsQkGbwyHyArG3Varbeqaqb/pZF2khc7/Do8Wubw3JGBoR9FoLUiSMw/q4esoCdvykoC6bTHgE/LpKf9mx0J9NdQrmhjftkt8VoPKrxdVzMFAsIqA1f4GbFTlQ4lZA2O2jHWtf5PE3i/rZLTB5VcX3C5nEjt/LBgMrtIJtS+KSwsqUK7U3vRKiaY++hFdRBbl6XuVDbk8AromayOpZI64sa8i2P/FyJtLGc9gdmyZXGMjfWeD0l28Pddg+oa0dQ++R0qh/oTSTvIb9cIHxaAqRCBIbyvO9WgUHp2lWDveA9XeZUZ/NKJ9K+2LuXJfKHLX/SMwKK2LTuUzUXQhRs6WjszhZB34OVTxl2FvlPKMLO6W+4oJKaQBXBfoRDlBqvVfX3B6IjlwBT+h2K09S/lyttVRsTwHutD7vPH1Jh6Xrqsw5yV9tLAMSWFkTdnBl81SpYQ/MkRe4jaM0mW1iRxIMHVhsnsAdJfArJ7qPjsAPi/ivdFR90dUk1SsYRMqt7ArrqJlNoOs7+jvwyFnk9RqQ34nNuCfxsWxclFSJ92MR1DGx1D9fBsDlGKoOfOvdgaHueuxKujKdjhCdUGEfcJ41ZfP4fWhjgL8csw4jql/OH44lacYzEhfWYHh1cTsSmnmYC7jDSNfg+6NrvfVJLpDL3DHV4GE+NkP0Xl+jcAkrYiD5//GGtZGJklBk+ik8Ld6gANkvF23yWQsH/bn9WGrXGE5Xnz54JH17Lsx0lSL+Aivls5DGKqDDSIGgzR3UOh+SMQEcS09QAgMY0VqV+0+GUz62mI6SxiDYdqeQgZ+s7c1iizVFLgKlrCvLCyyCoBu/iLHxCw3tes0W9HyyykxTONZJCSgkF2lHuRLv4fwTGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1oYWlrdS01LjUtMjAyNjEwMDd8Y2xhdWRlLW9uLWF3cyJ9"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 3139,
+   "completion_tokens": 394,
+   "total_tokens": 3533,
+   "cost": 0.0005109,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.0005109,
+    "upstream_inference_prompt_cost": 0.0003139,
+    "upstream_inference_completions_cost": 0.000197
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 173,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

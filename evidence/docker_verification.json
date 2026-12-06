@@ -1,0 +1,19 @@
+{
+  "tested_image_id": "sha256:0938b53302d1b330145fd9df3a10aee4ef98989b36f4e1b20edd9d865dabcddc",
+  "image": "team6-track2:latest",
+  "build_exit_code": 0,
+  "reported_reproduction_exit_code": 0,
+  "reported_tasks": 8,
+  "source_code_mounted": false,
+  "all_reported_fingerprints_match": true,
+  "fresh_end_to_end": {
+    "pipeline": "fiber",
+    "seed": 7001,
+    "exit_code": 0,
+    "complete_model_responses": 2,
+    "max_tokens": 64000,
+    "temperature": 0,
+    "reasoning_effort": "high"
+  },
+  "note": "Documentation and evidence were finalized after testing; generator and evaluator code are unchanged."
+}

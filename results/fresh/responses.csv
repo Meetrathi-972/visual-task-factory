@@ -1,0 +1,11 @@
+model,task_id,status,parsed,question_type,response,ref_answer,correct,finish_reason,error
+anthropic/claude-haiku-5.5,akhil_fiber_trace_7001,ok,2.0,fiber_trace,"The path ends at SW-CORE-02 port 2. This rests on reading the stage 1 cord from GPU-TRAY-07 port 01 as landing at PP-A port 12, which is the steepest curve from that port and the hardest part of the diagram to read.
+
+1. Stage 1: GPU-TRAY-07 port 01 → PP-A port 12.
+2. Stage 2 (MTP trunk, Type B: n → 13−n): PP-A port 12 → PP-B port 1.
+3. Stage 3: PP-B port 01 → PP-C port 02.
+4. Stage 4 (MTP trunk, Type C: pairs flipped 1↔2, 3↔4, …, 11↔12): PP-C port 02 → PP-D port 01.
+5. Stage 5: PP-D port 01 → SW-CORE-02 port 02.
+
+FINAL ANSWER: 2",9,0,stop,
+openai/gpt-6-luna,akhil_fiber_trace_7001,ok,9.0,fiber_trace,FINAL ANSWER: 9,9,1,stop,

@@ -1,0 +1,90 @@
+{
+  "models": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+  ],
+  "temperature": 0,
+  "reasoning": {
+    "effort": "high"
+  },
+  "max_tokens": 64000,
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "prompt_template": {
+    "system": "Solve the task using only the supplied question and image(s). You may reason before answering. End with FINAL ANSWER: followed by the requested scalar or a JSON array for a sequence. For a spatial reconstruction use the JSON array of placement objects specified in the question.",
+    "user": "Exact task.question, followed by the task images in order"
+  },
+  "input_mode": "task.images when present, otherwise task.image",
+  "model_registry": [
+    {
+      "id": "anthropic/claude-haiku-5.5",
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "context_length": 1000000,
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000001",
+        "input_cache_write": "0.000000125",
+        "input_cache_write_1h": "0.0000002",
+        "overrides": [
+          {
+            "min_prompt_tokens": 100000,
+            "prompt": "0.0000005",
+            "completion": "0.0000025",
+            "input_cache_read": "0.00000005",
+            "input_cache_write": "0.000000625",
+            "input_cache_write_1h": "0.000001"
+          }
+        ]
+      }
+    },
+    {
+      "id": "openai/gpt-6-luna",
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "context_length": 1050000,
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000001",
+        "input_cache_write": "0.000000125",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.0000002",
+            "completion": "0.00000075",
+            "input_cache_read": "0.00000002",
+            "input_cache_write": "0.00000025"
+          }
+        ]
+      }
+    }
+  ],
+  "temperature_note": "temperature=0 is sent to OpenRouter for both models. Registry supported_parameters may omit temperature; the response does not attest provider enforcement.",
+  "scoring": "eval/scoring.py; reconstruction delegates to validate/visual_reconstruction/scoring.py",
+  "cache_key": "SHA-256 of exact question, image bytes, model, response instructions and requested settings"
+}

@@ -1,0 +1,15 @@
+{
+  "models": {
+    "anthropic/claude-haiku-5.5": {
+      "correct": 4,
+      "total": 8
+    },
+    "openai/gpt-6-luna": {
+      "correct": 4,
+      "total": 8
+    }
+  },
+  "n_tasks": 8,
+  "complete_rows": 16,
+  "all_responses_complete": true
+}

@@ -1,0 +1,103 @@
+{
+ "status": "ok",
+ "response": "The component at D2 differs from the reference: it appears incorrectly oriented or seated.\n\nFINAL ANSWER: D2",
+ "finish_reason": "stop",
+ "error": "",
+ "usage": {
+  "prompt_tokens": 4819,
+  "completion_tokens": 831,
+  "total_tokens": 5650,
+  "cost": 0.00046396,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4816,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00046396,
+   "upstream_inference_prompt_cost": 4.846e-05,
+   "upstream_inference_completions_cost": 0.0004155
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 802,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "raw": {
+  "id": "gen-1794686163-JYDu8STHHI5ZDQGLNJLz",
+  "object": "chat.completion",
+  "created": 1794686163,
+  "model": "openai/gpt-6-luna",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "The component at D2 differs from the reference: it appears incorrectly oriented or seated.\n\nFINAL ANSWER: D2",
+     "refusal": null,
+     "reasoning": "**Inspecting assembly defect**\n\nI need to compare board images to identify an assembly defect, focusing particularly on the orientation or possibly missing components. I\u2019m examining the right side around D2 and comparing it to the left side. Most components look similar, but D2 might be absent or misplaced. I\u2019ll check the labeling of resistors R2, R3, and R4 along with their corresponding LEDs, and it seems D2 might be rotated. The inspected D2 looks different from its reference image. Let's zoom in and clarify this further.**Examining component labels**\n\nI'm inspecting the labels on the board. The orientation shows top R4 resistor and D3 LED, middle R3 resistor and D2 LED footprint, and bottom R2 resistor with D1 LED. It seems D2 appears as a strange circular/silver object, potentially misplaced or rotated. I\u2019ve noticed that in the inspected image, D2 has two pale pads, which might indicate it\u2019s missing. When comparing coordinates, I see D1 is consistent with its rectangular shape in the reference, whereas D2 looks off.**Determining component defects**\n\nIt seems likely that D2 is either missing or replaced by a strange part. I need to figure out if the defect is with D2 or R3. When I compare R3, the reference has a horizontal text label of 131, and it seems the inspected R3 also has that label, appearing mostly okay. However, at the inspected R3 row, there's something at the D2 location that looks like it may be rotated 90 degrees, which is concerning.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Inspecting assembly defect**\n\nI need to compare board images to identify an assembly defect, focusing particularly on the orientation or possibly missing components. I\u2019m examining the right side around D2 and comparing it to the left side. Most components look similar, but D2 might be absent or misplaced. I\u2019ll check the labeling of resistors R2, R3, and R4 along with their corresponding LEDs, and it seems D2 might be rotated. The inspected D2 looks different from its reference image. Let's zoom in and clarify this further.**Examining component labels**\n\nI'm inspecting the labels on the board. The orientation shows top R4 resistor and D3 LED, middle R3 resistor and D2 LED footprint, and bottom R2 resistor with D1 LED. It seems D2 appears as a strange circular/silver object, potentially misplaced or rotated. I\u2019ve noticed that in the inspected image, D2 has two pale pads, which might indicate it\u2019s missing. When comparing coordinates, I see D1 is consistent with its rectangular shape in the reference, whereas D2 looks off.**Determining component defects**\n\nIt seems likely that D2 is either missing or replaced by a strange part. I need to figure out if the defect is with D2 or R3. When I compare R3, the reference has a horizontal text label of 131, and it seems the inspected R3 also has that label, appearing mostly okay. However, at the inspected R3 row, there's something at the D2 location that looks like it may be rotated 90 degrees, which is concerning.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "data": "gAAAAABq-Lzdt2trKm14wndNzoDLckn2HysPPxYExOWXys1CF5KhnPekYzFEyIShLYzw_GktMBHFgKyHJ3-GiPpaoWSuneb4cr801rCo4_Pt93OA2twhp9jOh__ukshzdzZCvXvHeNpmIWheplCt_Qlym2oJ_Iw-93TM25RMM0A5duIMwpzPW_VayD_s6Aj_P7eBxbzB32upWpDfZVveYZrFfUDwNyuaa2c5F4VVfl3MJ0gpttlA9uMBbWsA28_q7qlPukwulV7drVmYltiJ4h_NWqegRw98MLRm-Q_33_vJY6Py03xAH4sVqY84K-HDcf_gm-f-Z6L8QJgFER-3_bs1SZG2P2XnWPSrCW9r7V_ycm9Snriu8UfZsO1VdX0_XyJuQBDH9NaoZs_W_GYqR2ju9dt269S5_QggFNDJA1YuvoBPBfARVO5mjww-ZFJ4DnnJEzl19uirWWStPohXiJ9JLBcYLoYwz1NoQNL46EiXCh7dXsjSpIYy4BQOP4IW7rkRSIv-8kZ7nDoXar0bWCQ1t6pHo4jRaevDKfgJjQqq5lm47FbFueK1Ivo6ioiU1mFdEJZB2E8byEXMG9LhBFkrGveLS9Fi2veSACs15Q9z-nfA6H8OYh3AmmRKM6cGuTEPVVyvnsN-Jv9zfPV-f8OEKXIRU3bKpHZFgn_86BCZcGYaOclanJVizNxr5c5X04-v1qYB8BFwlI_RQxVikvaiVzzjBEN-NwRvErTUnCXllHSl2aPR0FGWMqMjZoeTlpiWW5TmkC_Gx548k9ykZ0mBtWxEv8V4-OfQdqOQ0RJOyFKVi4xYrou8JEycSnUpk0_uRUaUDWXpsRN4vCKUj_xKolZ8TrDb9r3w1kY7XX6TFr_nZKPud6W7cMLWfjjD_IU-fwQajepDw8uZuZGQ9mUHI5RI54zmwcoI8pMmWfeWSEYbWO3LzPScrcH-59DeE8KEWHIyxL7-_byMwymljBWdqnF1tFw7GS5q6257zPm2jWLP6saFkOZnW17h0-l-T8F5K144gA1FfwkH2Q_fSDlQnx9psIbHgGVYNAWEkNk47P1xj0yXtlV8-CEF2xtTBAkcpl_-jKZRKzmvJ2h7c6tVIcYUeTubsv67gNP2FtZg9S9BAANq_tC4MVnJzSDIS6wMwdgdKT0ANZljAyQDMBO5SYrUuV6ofVw8Wt8qwfrxVXmxo7YaPP_r4cwsF7N5rwCtifAJLLsYUJ2oSXu7I0NxYFy9gqdYnihUqCH5r3o1g7v-ZLcm3An9OaRX291V6fChNnZDqwJ82-77eYM-zmXGFyBd2-0Dh8q5YsgY_M3CXEgtpUkKC2nMagBUvAanaLsxRAqMuqOolMdIEzbmvbQTWWJXrSSy1Cfm6PLDA9iVD2JOCwiTdVPvFB9BsSYrcZAjVN42zQqMjNjno4f2RE0z9076YVxlSlhaILIkoiPh3GUOh035oe6AB82Qjgw6lpPYpQ3-2ZxQjk6sEJiySNt_u_iXkOVd2fNli11W_RjOCH4LzQ2G4JyUfoaa9a0r30n69PtagRPHtOBKCq6lSUJmBdDPN7NZjT2Z8VttUPHvodpNB7NaWNdkKXsAJW8FYs6z-AA_HrXVKI291vnCpata_fZ3_ZaSn-GTurUvevxpQjXShY8XXGkxY0zU6iz3OYMKE1U_uZZz8yY2q5zZY7h5sUABIBiCns4BbaXZiQH4KSRcX9QUa1nmz_Ep9OlLOdEkhzD8h5fLrXWsujZCdwTPW6jv25RAuX71iO-ByOeLigyzevT3t13t9Ei8XDIWchcYfZ6PHVNkbzZXWus4PLHppIR3_zeOZclb6nZWhY8vJ3dKQc7feYGnor1RxxURXonx9FRzF-IzPmMb0vvHKrq6JLCM66vlE0b_oE4OFygzvlsOR9iehrzH-JvM26HguFlWOsHSCCelU2YYlRJcPlETKvqE9vb079FbURP6bN6KdELYoBaoid1s1Vm5mufQnTAmo_QIykCx6D4HrqanliJ3Cwk8CIbTFGtqYQX13Ucd0Ceruy7S50__2MV0vGO5XXSKURAdBqOOWZaWXP9_PH8Bh2LEl92jjc4YNhpECh12iHrv22VrwhX5bksE8R7OYTzeuIknie4mr-EVgnuHVoA2UvFspOqqquEG0RxR5990itrjCQKfYyyhcyvQxzdJx4v4BUFOqGzj4tmktTlE2Ws6EQgqybDu_b9zElatUdoKF6rislHBmNdqL9dHNYQqZ25nf3XU4zD5QvhLkthu6KQ7wojaPVeBDJmtUuUxjez6HkisInltEAb1viZeEvLHMQhv1KotoLwIrAleuUNuJ1FkvydAvXTKUyQzdZXPDtiJwGGI8uba5PqsMjX0zJTjJjKOGppnxmYYaZwtlpip_StgNRTlfgC235nvvSzlEdn51WGfPoo8E_cWeE4HgeOdU9VEUJGpPDAJXVefU2AXhLfxHlUUoGUuxYtva3qGZvmV1dcHwTrEmIPi69FretucL4rDHH7AVIpENPExRmuYqGkrGqZ7KkqiIPZigqPudgP91C7SODX5FiS_gfzR0rJA6gyyCmqr1A50dpVOCp33Zjca0FcNfHDGsgInrS6u75csh1QXcVyuzct26R5n-DqscQHkoBoPSTwJyfoW2rdMOZYKsmE93F5aRlokd448GjSoOC8OPwmjJfrY9zElfRUvOlXACe28y12XUI1uKFxLHZFXLyX3eG4DcR8P2dQJdFJsEQ2bPa0XjLF7faV7nS8MCsNfdR7nnKTQkN0wwGRjrMFOO5iDTUYvf2QVCrl6w1RjLCJsBuFQlbZAIhD91NU4WvCqb4gvygeTCUNDf263K-C8fMq7cQf40HZNhRhmizG1WgHrV3pGonNp2m-Wi_1EoOUyoAYdxHy_0MdB3Fn_A1RlRLTzOXO9bHyF_C0bq97tjZzTJMDZ0_Bt-mcjxVuj52fGCVCqmAgNGUyPae0bpJoVYJaC277Q5NeaVejMtDk2DNjHwqNfFNYSRihxNGlcAM6XDGYWmXM-kbSkCuWT2KVAa4bMBm2eYCPuX6sleP6yYL0WFMdIWcTnRGT2na4tlxUFf5UQHG_1U8EsN8mWLI94J9aPsvPG4U15I8oJoROLtDpFOty1g35hHqKrC9exE-fR7wixgHths_vuiX0n_iUTZQ38y-L6_bx9of3veRpyFobQtfd3kWx2R4csffzFUadrHyXUXrau_Xr5xjskeIsi8-mrGMLMaNYpbnvOpNNz3kCs_PbKeCNbKuoiBfn_DavS5JZElf9A44jD-OjAhHEJvoXRNXSSUo39VmnmF77ROUKsEDTyPr-Isv_FNd-iH4pZT2rfqlJG16826u1pcMbXgnzNvdiRb-HjOTq4hj8MgOtAmMbZf4KjN4sRU06zJqRF3blgljIAsSOvCSZxUt-fmilMfgDdG6lraXTsJQSdF4WAUYM7WtlNb6R0GHCx0cP9GZg7ZbitE3Z7-UEMrzGZhHdhhwkvTwAIFI7KVcyVWx3iTqzk7bqOsOlq_O1OoIeD8BA4u6dWPPHcLpdbbiQDsOg6ukFRrZTWoXQDfitdIkK617RB7YLEI_j413xmAyFZMrefM7T2k1EvoKoIhsRf7Dl88U2ZJJGSL6vKK84yvizO0EjXU606o3ArRT1BfkHMTy1u39Bqo5tUx31ziT72ELaL6_tJdRjMwQppWeNLPhlT9FpaCwgxlUaIAynaPzUJlpqfA0lEt_QcPsIGxWijbQx47vs3KwboRjBgw2Tw0g93ss2iJwy4Ws6fSRNeJP3sGuxRh0tYKKGwRm1f-h2RhG-SxpusyrPAAI-0rVn7TJZJuFjopwSdryRvQ0gRB2qWyg-49kgVRekZ4HaCbTfPfTtIUzNiHt7ter6yFb6p_0inAWhjfrx7iXp9kO1x9XQFEW8VJIPTbY1F76yIWnwXsSw2xuuwXVt8pRbp0dTgiGcd5J-7B8TXdRCjSwVUAa23T6HNT9xTNIuNQX3MpCAaXY5qOA9UTL7Q4xHZKVmcdnneyqGnfDMCBpeDr29KSd_sbuzodBvFtacJEw6M_nmPhGeXkXyJksd3YdMBvay1YkqaPWon5kGQ8f9wvnZg4PAgu7zAgVlf0KgtvECqNbk0KvpyxFnqXEWWzaHqRfv-wCu-Afce1mD1yyfM5czYr1Swt2JFMTvfC6ZjOKKJvmQBLBKKF2-I__N1fPkGEySGYwsSJlrpP0Rlp0_vRYTG1YEvVIrSFoPUrjl30k9LlYH-VghY_kDLzUwfFIMqSDZaBzfxDgXoD5WTu_zNaTfoeA9nOe0UnmTLqUx610JMKm0E4PHCx71hU4MRKyKe40xX28d3whfXWdReYcMi6zu0KqDfNiXMEFdTki-8UNlXAmTBNh8FvTk3pVQe2uFmLK1EQw3jRTwPjh47iiDgp7qLtyrJrOc34keFyLOXDPQqTYNI1N4QFbgimAhW4ufJ5zA7T71VZN6Z6WOw6_P6ck-6Pz9D3F-vgH1O3HcF4FWkD5fLvcVm2t9knLGzNpSsB11uyIS956kf4wDDg2dMe2axJbznIu50moi-Ufce9r9QYfgJqRqMTUjskpSwvk6VkH2qHAEVOk4t4C6orpiy1Ui75DMN-o-TW-pnbdVVSN_83X2oXhV4ciQpfYU9Q-IFneVPbzt_ruLHTRiH948JwExksbTXO4ltxKSQlcVDu5V8dnT85gAEl_tRG56Id42UauLyceer3U7W9vw2UKQKn76Ew-sFN49Gnh6ZTWobFGZVAzfOKBohA43YbO4ykC1jB2nUyzSaNqlyqPmyJdK1yWXk4DH9jZM-Azsx2VwpFd0h6rrJ0Bgfm2aIgk_4_9S_852_XnnXfXdKivwc9ixIMIN5qPVGll-hQP_v4QK_Ifwc3chSbP42JFYIaNeTIQmNvOzS2TP7xUmxw9oLDDqu5mUEGUa_ngc2B0fS7PYRbG__JA1cLW9P-kPF5YAkxOweWMREzfHlaWDWeerFuDZ08OnV7_dhiAwnU6t0DhD39Xm1yRXu_idxrkt_dejAVxLekexsM9EwCSKo_rRwHDqf7gAQIXUBi0Tw3AaEshsmA7sc7pMCnaCU_DnO_ndVUv04mU0FbcmZ7WCdolOt4HllcFUfJGnLNCW0-WKPTHFM3b_Q5sHYWPodh4aXhmis_nML6338iUseEyVo7vgQQJJRELVIl4IxxCeCYmuECcx7S1bdx6vTpmJ2Udg4nuZdnRD7cv3sTGgS1tSMTNYLNuR__xYo3ZEixMQ6jWHnDXGiCE-DZJ32ZvcGy8iUJhQA8zE0yaSTSvI_cIEJqNp1mqKkgatHTN1StzefxBuBT-OsiZERAapPDENRt8CqLkCT8_CAJnU4sNlYx317I83fyfS2mxdGZOUtDKNfcZmJ_FCJRRxFB1rn5I6ee7NXeZkGSP6pu3vy3x_b01Ui1SIygk31mPtluS9AsHDeV_mTFd0xKUuD3I2BbMfLqYctoN_mVddrj-iAtJPh0gphRPF5R2rvnOD8Wt31oMpKrlEgyg8ild7_2by4rVmPbHOJbyzCZ0FwcLg4RlT5Aun0Xy4t2IFDSdxOZULqZrsxT46iZhTf9UkzhPFCJloMM9G1e8OWG6NWt3fTa0K57gmlmRcC-dxWaBkfmcUUF_n2cZIPPnYl4eKDY8c7lXNRRSybx6_5Ccyhb_SW_3SLf5AW4VlV2tTC-5iPegI8JU9MoOIse_OubKiZKarQ14GFqjAZ1YPO3Y9XDV2YJIuqiEooTudhcJ3A4lhiNJ_fGB5ja6NXEroIdQlwUMVJFTCylxR78iZRnYecynDsoywdxG2xsXesB832iLMIhBMOxzNcGD5LCCBS7Cx8Ez8Fr2lmZJUS8UdJ0jGELvEHOwNB_USPxPAJ8PAqdvx-gpjNK85Bft2-sLsEL2leT3cpUtKSCcZZNIkJ_nvnuNHn47EAZXGflmoopucRaLIjskO-ImWqCQcMDL8jFOZRAgWzAHZ971nF8TBBMwgew8bsiINNOXdOLlZKgb7QoOn7WaMsWOx0M4er_DbuUL9z4cmaj3Vbdn37IfVYwze2bs19SBnN1Hd1u7A1L_3EGy7IN08xBwMZ0BkUNLHL6kOTJTfPT9lF5mcYlupwHw6VQLRSIym7iErgZMsjelobAzp7NSEFf3666iaRtXP1SHaV8rARTESIqHaiJRth6CVtWPFLvMOJcZF4G5Ue7ARyhkFvwfDepsv0uTM9nYcWYMM0hzbZo1Vif8ltCtlht1zGBzrgXI4k3xr2a1-F8vcJs2JH-E1urir3sCFu-41bIDEOdpT6jzr5NAUJx4oKBrBs1m0WwKm6K8Po6GbX47qQLsTdmtZQGndcNObk3Oa5CmSD1TbOL0hpH_ux8OESFnUHq1rP39cbLkuTnNU6qNL6fsFmPAgaK-8qBX55nL3Z9cVVdZgMC5AUfrzXHx0f4RTOMq8wPpIMg4kfpQTEKtUBTJePTni6rEnzxAzCT2bo2tyu6pNjR5eePQaeiriy9G_wN28xfCbx3j6qtfdZ71TJzVf88z-nksHXGMTPz_hTvXvmo_KLQqHGqQFihkahoEYoVwXSzR0da6L6JFHvi3NvqmnZkyRSEtr664eaquafEGfqdbuXEkTAX1HdgHKHYpcJHXpaNya1xWuUqcIJKgiwZUMt7ysFYEov6E3YhaQ3DM_sfCYbzuIcyInWER6RCdZkrzKyrlzCNJMAOxtYfQAyZpPqN2TslPbwqYQ2Vx70N4eNLBItdCzVaZ3HkEBnqvEv5ST6pT0mHPDpcIzcIiGUlVyYJDuJj5A8QVVMXR_moI92L1lLdlNm99hT5EKCUNaZXuI6ptvY1SXt68xvjslmIXElqT6z1zp8hkfB5hbsK0awyFgpffXOHy0Vpfxx2RYzeWGfawLUeAW8qUz7eGgAE8r2XxBDAM-FGszGtdQKPGovQ0sJ7lChL8sSdIye0Scb79lICXlxCI_eOPvVgiPYIn6i8Aj79Z_NEBsLBTmYJ0-8NNrQQ9oOjyyAR063UTZxspf2s2C6lZGfhzoPBop5ocOdtWIXhK7pSAcXHRCmF_qMybdY-sLBj9ga7zpMsi9gu_oZWZC2T3aoyWhMC0KBwsZ-1u7QTNz8Cvaw0xbyX0iRp-d8Rl6TTXog8PqVx7U82c1XAxDwR1TruyagjmD46BbaxbvLGHoieV8P9E_zpgoqLG8stL2r6vT9pzBGvQEeu3fXGP5u4VlAuXtO-O7czzmdIMlovp3hRXbjn2SI1qbQDzaWUcD6xoVphuzitempxRtZyK21sF6C734d3RSWSNQcUXummmugPwOzCcmVW5_1uAz53q6WvHtLGKostGhefBLXJF3GNlH5-Ar8OX35wXaqhFXnEMac82iTM-8hc5hQJiGA8cmxxKccrRbnY8WAjmo5OKmq9djue1XUw5QcdTMHw5JyqmIclDzyDcnRVL64FcB9XE0k1SKKkq4MHit_xtw-yyc6mvaj6mwsENhUEojz4PAdk5xYKUEESXpeCcllakhV_tuQLPKV1826oeZw5PgygXiGcdDV5dDo_gsd2of0mmeSjxkg8yYJ75TgmE1Gw9vltm0O3j58V0MTpvggK7uq-w7zyUaeIZALbSQ-retzgIQFw3JXb-UywmhoJzz9isYofNAlrD-8b-YDr1xZB4YR-et99LvdS7y_S3dzWSE5d5GxmQprQoeDTHElJPE-4Fxf-PEwZ6phJNVPW2MIxE9s8ERYjbB5qKkWp6-S7inqch0HNUPTIrOUFTnyIUlyhcadVnhN8wx72yHSPyBJyrVxD7k3qbZIoVke9u9YbPpkXRfbftgqRZS8mhUi79o8s3utheoNx3COgCfd2UOabhzOg-OUdXxNZ38=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LWx1bmEtMjAyNjA5MjJ8b3BlbmFpIn0",
+       "format": "openai-responses-v1",
+       "id": "rs_0f54758b11095736016af8bcd52ac487d1b0540a0e448175ff",
+       "index": 1
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Investigating Component Orientation**\n\nI'm noticing an anomaly with the component at D2, which seems to be rotated 90 degrees. When I look at the broader image clues, D2 appears to have two circular metal regions because the LED may have turned. The layout shows vertically oriented LED packages, but D2 looks horizontal. The area around D2 shows a white package that seems misoriented \u2013 maybe it's a defect? I should clarify that D2 is the main concern and address other components like C11.**Comparing Resistor and LED Orientation**\n\nI\u2019m inspecting the reference for R3, which is a resistor to the left of D2. The reference R3 shows black and white text \"131\" aligned horizontally. When I check R3 in the inspected image, it matches this setup. But D2, a green LED with likely white markings, looks odd because it has two metal pads \u2013 one component appears rotated sideways. This seems different from the expected orientation, which likely identifies the issue as D2.",
+       "format": "openai-responses-v1",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "data": "gAAAAABq-LzgVY8c44n6DG-ignVUZUa3MDf0yogdrGZPq3YlaKjsaBBQNDdfPoY8NuNjocblbOgLo50OC_61tio6-rqhEy3-y3rHYHS65ByV9y6OIMCCGPq4RYo7NqrxnaMznfTxtIPoLz_AcGR7Uv_b09HhZFXydNSaUHiAt81Uda1cKiBpn45mnBXr6RvyHxQNrTM-kZAQdsUOmsyeJlzbVgZ05T4-Qcl3x6a3pRTkuATLIwzdsE_kZEza4yqeHZDm5TtLyoF0dp79kqoMgl3fOiivnU87QXAE-rXmL1qVzXDX8Hn2b_DTGnxJ62ygDwFjL5gWK7dqWXH6hPdTzWeS8_PzE8RZqPIWvVdBtS_hJApemnqPu91gcDJGZHrH31DE_b-BPLYTiIck4zCvC_F7_TA0-fcX5ZEq_gkrIXtNjuzZnP0m9b5VkhWaoiHsVaJbynXyU52d8TFNZAuISULEjN3xwIFkDLMeBUzMYVVdbQDN7qG8zd8jLBd-XEmNPLcXa4uaYi1ea5dhTYPxhIw6EgtnABccV-Fb7DPpjBir8MvgWQL3o_-DEOWfzkBERXxIzwVoMOeyiQ_CuMa2teVuS48V_xf9Pqs4XJcC7QG_FJcQJ_wy76hVrvnSB2OGKcUxaeYMzldRbSplDI7PvHfA05RvFP_4el8qxrqyDMj6oQMMJ3UiAbho4qNvS2cA0sXJJok5U54_ulwT6085LydUDzYRxbmDzA_qGM2nAURp4ekLSJ23cZ1RkWu2IREOLCH7X32ow_jgxq7mb3ILPgdu7tNyDEU3gZ-iKqjEx0qKhRMakm7CZrk11mV-9NKeE036pMbV109F-J5hq42PByy2YAWj4F0jrU2UCjWfPcE_glSo1jELbXbMcNcx555kwzBASVAxLPyEZEhKruNefeTxfhJIpJECRLA--YwNzI4_lNZCexd_1N9ykzChrQf2rDBbINY_mpSMkRo5HpYVrr9tG3NWFdQvWOz7kUO8SNpF8WguoqmSYSIn41-yvTGbYSw7el0-BWInA5vXJT7uERF2InNcmx5IAuahPxEdWuv1lCBqDmc9SXnGAW0QrOntuL_R3gRxPosbqhMA-WNTZzRnItk-T3ApZOVFyhy3a1TwLeEXtdBe6utsZjjSQosBrmvuDTlrzUs9L9TVCrff9hbkX3mZiRzj3NcRZu0_ijKRfJCY-33jjrFtxix6_bLG-cAR4ELJP7ZXjM0CrUx7lydlXQa8ioPs64_a1cfjGqWkZHiBZrW7AVtCMJZD87y5ramHhDnD6VunFCyaUq3CoOuySMLNr29dSrSqpdtOB8hTKXCH1aT7xp9Z4S3mfgBFEFEIrY_zkOo1Du3oa_BxA0A17zWpnMf1sGkndPKVhdCqNK8UetjiscMzacJBZyOXBVLY3Sm5xv3FCfum02VM3FC0140nnKGFaYUViQgPafVRek_wKSa7DVgMLl3KbhPfayt4H25YHZbDoXvZiROg2WYt72D44g10sG2mrqKb32zH8Fbr97M_Uk8UBZhRjpVZEkntkb8wRh9wSkJOjCEKloPhE3TS5FrZKd3N6AHf-ji5EfyNFOzV1_ykveqXbZ71wl-q49yGgKSIrpEhSivHaJHdEZwe4-7ZoXVpic1W13vTQXRcIaLYq3wnE68YBMTS_Aq1nDy4sZWryZn-Y9xrfUf9HlLfQVSpAUJuhW8VdSEcHW6j39QKiIlxurKSF9twFisQFFR1ZAgCNGH6v3JY4tT2HGmONtmNRJtCLH01bAD451MY31AUbJkMETZ6gyzw8udsWf5AkXsC3bH7pXKFTmiyXRGO9V-Aol5nd6EqLtV_L_1DysTiv1onqwpqhMZ4AgsgsFdfrDmtOhuFe7bysP1jZYZGkp1hG_txdHU15w3qbqnJhJCYug0PSy6m1TBg9SDljhCZUsoKbfx6kq4HgcwbcqC2F3qcCSPVPwzn7tNouLDkyYdocjDLq1owgNMUeL-WjezqfOc73ZAnR4pglCGaozI5OSeBW_gwKSRa5ROsRVXVo7pkl3WGeIA5LaJ979JficA9vnS_7Q7D7cKqdvCUFjXUpRCgZUMSYO6laql7VEoB-hB9PfbtLDs8YYh1MZQ03J7BHF-fT3Qfo2z8nm78gSOLF3xcbC3r_OTpjIAu8G8mSpW9LiIXmK3Am9lRci_QTVzD65YOJRjHMFfT_oG_MeMkzQyKPDN2xTrmDMscimHCpomeLpFEb39_FA3WfCqJMe3rFbsj6Ma0XZf3JLbsjFsmf1T52UIE34MxGmJd3xHpS4eSnF37s4tTDFKzs2v0dcKj5E7BKFiz0elgB5r_rdCMXJXRxvoWh84RyLOZtMkhMW6TPOO_ilUzLMTkFex46_Fola25dxO9MqYjfsxVy6zRmJGc9AdKm8LD7zobnf0Rob9cOUhKJxD7ABkUVMAhjeckXhyLyQm86telYqSAvVh4luWNbcUlwSgvYo6nQuKtFHp3N1Wd42J0p_dOloxYxf3DRR2lR4O2IVpp5Tg6W7agnT2noTe5NkLQCbLWmYK1ZKjXOfyjMipeCb1goPdT71PAIGYiWOsONnZp2rfvFRrf-3bV41P9N_i3QV003nxVQllOziAkINiCobsr_sZ5PZg1vri_yW4gloeh6gwzOYcPjzej1wGTgBNd29PphnKsWogMmCiZFkozOMpzAGpDVav0PdbplWYJ9_Gtal_1wKWcu_ze9GvtDJbEJCSPiPO-Pc1KhTK8FHL6VYr5h7bg1OAzUHPeGlfU3qM72UJCb7OqAMiixZXkjTRDOTDzUCqTVRQrNV1Q9Xu8m5RAoFXL0VZTvgGfr72Hs8Oz8Ob5VZf3aMERMBqS4DHz4FRLL-RxssBkLdw6iZG2Vbpq1cbHXe5Az_32lk4NgCWnKwJK8gLzB11ErAgbLzswTGq7I-hfqoQaCY4HqPXcHS0FncwtbHvTeq4GWVtiILUbj0IjLOWeKL4gzbh1hYcTRCEw70OTHOf0sOHCYxwmKo4S93JTuuQVOLKq-7imt5yRGIpIvAKXT9krOHdxxJlgd9v8ae7V4WFtuR6UgH40BehLSf3_bo0-TPuifeTMs-3PiX24fspE3hlbDM9IbWACZgklSpFCuUCkJ4PmsGyA3LmFfBCE3jLrXoGF1hdzfI7VMbyZcIkanZgbEc6SsJS_-_Sjrch8-WuufOd8ZBc5ve12tCbrFCaJfzW5V8NEoNR54mgR-k3j4lA2aenqfqae8atXRiNVALJrPRvDSKm8QG744Sty0IASYHdMwMrzSGYxzbCdDgkcqG4EU7m75rHfv0Vz7FmPN5aSb0v1GB1MOu8aHVhztA8slK5LY2dK0yvC2jyQYfQFlB2iU4Ej9VIkg5Yemv0mPaq8ucIP6iq_jsTMDsBCp8SlHu92PzqBH8eykVoT2IOWJ9rpn04ml_xYAAAt66zyTrz6dSH1-SLinyTxJ9EaXI4dllrICtUXVkgfROA91DFZoQbKddyxkSE4RfHfFQ551o5yImWPv4cyDuNXNkQS2cCrGIaU4NsHWyVSOzEhspj-WjLpOvZXJ7Ely9An4OeVIHykXvLrpEiYhxKFWXch5F4E3ad2GtGZoBXKn0h_Y1bw5zJsmRthkjbYTEg1_nm3IB-U5Itw85KBISIqH7iWkjmLVejXmfzNT6mfStHZC_apCW4oFQR4A1BA3ruakmu10Ivq2z7T-w9rZu8-Hx1-ZKX1zwveoxD1SqrGKBcmSZUgs5gXFdRIkAx_WYv3q_ikAHeYMMXy8WW4oxM1pFZSlsubceVJWWShA_6GdNBEqS03pP4KjwqCpzioFcOt8Uua9ZM1U3ajX3UXUSYSydmX-1c98XqHY1fqFi9lswwHzFu_fuK0vAO9V66BhIWWOKlUwSC1ZGlE-aSq5cbtQF5-XfAreJQIAJj-ZHA2kJ8JzNc4lpmORn1lKt5fSH_Fu3jPdz70Boeq77CzMBvpsvTf4u6DLvFrlKtKMif6IFXe7zJBvkZbOqqZeOMlZqYfIwXV2ejoii9b4HcxGxlypVt7qL5oLuLibKrv8wVcRyac6IIvLTxDIZncLVpEDHS43_t7UjnjTqVluzXmC3euwOzOg3dMMXERPYSMRWcRzN6PTtbx1hbI7cBBWbaK6AN3B4BA2F7ekEG5DI1TCNvgspF3DL4GXZuTWUxCKfiEGPYyW3mPF1YTZuOKNp83GrfQdQb7ke4_hd1xbQIjidRW01al7MZ1XiIBgbAdgn6NkbyDCTOfUTCCJTBL1N4Xcqvz14Ug9k1RIhJSDbtz_sfJKMypNqmZX04NfK_9lYcKqnmZQfOKYxAeklvxwqktRkdKURBw0EJinyXVoyHkfNud9JNpqskAlKnm1K_Obud5X4BTkDHyFtq4jZDZgliUtHPcalgcSA13zyEbBivjrPB4jQrLxlDMRLtEjWMi-KAIVlNGLyv960OkLOkiE41uuevkkJ_fW-EPloCQ5NahY_Rv5UDjZBcKmNqwFzne6vZmGQpp6BuHBgLGbDeeKdfBMPu6o_UJdnRT8gKa2d-k-6U0TcBJmh8ki99kpOw5lhBXSYyWEAS9Bg3AqhXOCx6_bHNdOPeFu3be-Tt8YlDGaz9flGyhxmQgP2ZVVylodB5bKvm0Jtqc8h7f8XCbcBMawcYe3rOXyD8tNjUMT_trS1AqUdhc5MkUonYbx2r012AlT4jmTpc3nNi-yqVYLLMatFK_DboD8XR9RgBJ0Z3pxE6Etpj5Ep3my7eOMMInJacKKRyO9XpBThqtB08ASglUwnf9AwKbd1Eb87ykv-tegK0R_--vEvsCVCxOCVcniPofCU6s97X1EB3lnjBxefkvHx0uNpoAOnDt-LFoWktalYs7aZeuBd6rMO0TBEql3AppVaiH-T5t6tMWSTxWxRIPzjKo-diEohV3StKBkQ6GnDNomwGuautEas_4XPgP10xXoHiYz7iX37UADpxlz4Xn7gZIm8jigpvQaL-1MH9OlzolU7lTQKpJAEPunAeLzXJoZTDRdStafNBvPq6IgIVVOe256QST_gsOL1DB9mllEXJ50aj1ZxKZRjtoJK-MPnw6z-LWt1DFDXtIneq4_TNLknPQ88IzOvdOJamLLxQPGMemnazsWAUx1K-vOMJyr87Fc90omW6nMOEq3T9LGVBspUVGCUmuDKLg7JgK6LxLc-DemZqBb_ec8D3ldk69PbAHY3ce2YpFei1k8pWD96Jfl_dPxYdC2kqJoWSzr3knBRo05nYFXQH_rdRUilrX78sAcQ__E2wqkWu2nDXKWTivjWaNOV1uBQNm9unGNLrXDiQP76YNahesufXF4C-6yGIGpbzehI1S1vdS37yqoMu4e0XgXAafE0SIdvC_iwD_phLhH0UkU3MXTUr_8RCXF5NoXrMa2MVe6Ay8xHhAkDLLFhzCop158Z2TkbHXMATltIVJmngJKAzJ9hJhEzFAfHGCJVoEhPOow4ruUrnBm7A-XDKIJqDLwrkHly8=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LWx1bmEtMjAyNjA5MjJ8b3BlbmFpIn0",
+       "format": "openai-responses-v1",
+       "id": "rs_0f54758b11095736016af8bcdd8f3887d1b3d72e0048884c97",
+       "index": 3
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 4819,
+   "completion_tokens": 831,
+   "total_tokens": 5650,
+   "cost": 0.00046396,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 4816,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.00046396,
+    "upstream_inference_prompt_cost": 4.846e-05,
+    "upstream_inference_completions_cost": 0.0004155
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 802,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

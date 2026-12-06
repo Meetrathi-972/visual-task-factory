@@ -1,0 +1,130 @@
+{
+  "anthropic/claude-haiku-5.5/akhil_brain_p306_spike": {
+    "correct": false
+  },
+  "anthropic/claude-haiku-5.5/akhil_fiber_trace_22": {
+    "correct": false
+  },
+  "anthropic/claude-haiku-5.5/fin-02400-pri-h-L0": {
+    "correct": true
+  },
+  "anthropic/claude-haiku-5.5/measurebench_ext_analog_dial_one_tick_counterfactual_0006": {
+    "correct": true
+  },
+  "anthropic/claude-haiku-5.5/akhil_heads_401": {
+    "correct": false
+  },
+  "anthropic/claude-haiku-5.5/akhil_xsec_hard_max_cut_interval_20260707": {
+    "correct": true
+  },
+  "openai/gpt-6-luna/akhil_fiber_trace_22": {
+    "correct": false
+  },
+  "openai/gpt-6-luna/akhil_brain_p306_spike": {
+    "correct": false
+  },
+  "openai/gpt-6-luna/akhil_xsec_hard_max_cut_interval_20260707": {
+    "correct": true
+  },
+  "openai/gpt-6-luna/fin-02400-pri-h-L0": {
+    "correct": true
+  },
+  "openai/gpt-6-luna/measurebench_ext_analog_dial_one_tick_counterfactual_0006": {
+    "correct": true
+  },
+  "openai/gpt-6-luna/akhil_heads_401": {
+    "correct": false
+  },
+  "anthropic/claude-haiku-5.5/visual_reconstruction_global_spatial_reconstruction_s20261114": {
+    "correct": false,
+    "score": 0.2,
+    "details": [
+      {
+        "hole_id": 1,
+        "candidate_correct": true,
+        "transform_correct": false,
+        "center_correct": true,
+        "center_error_px": 0.7071067811865476,
+        "correct": false
+      },
+      {
+        "hole_id": 2,
+        "candidate_correct": true,
+        "transform_correct": false,
+        "center_correct": true,
+        "center_error_px": 0.7071067811865476,
+        "correct": false
+      },
+      {
+        "hole_id": 3,
+        "candidate_correct": true,
+        "transform_correct": true,
+        "center_correct": true,
+        "center_error_px": 0.7071067811865476,
+        "correct": true
+      },
+      {
+        "hole_id": 4,
+        "candidate_correct": false,
+        "transform_correct": false,
+        "center_correct": true,
+        "center_error_px": 1.5811388300841898,
+        "correct": false
+      },
+      {
+        "hole_id": 5,
+        "candidate_correct": false,
+        "transform_correct": false,
+        "center_correct": true,
+        "center_error_px": 1.5811388300841898,
+        "correct": false
+      }
+    ]
+  },
+  "openai/gpt-6-luna/visual_reconstruction_global_spatial_reconstruction_s20261114": {
+    "correct": false,
+    "score": 0.4,
+    "details": [
+      {
+        "hole_id": 1,
+        "candidate_correct": true,
+        "transform_correct": false,
+        "center_correct": true,
+        "center_error_px": 1.5811388300841898,
+        "correct": false
+      },
+      {
+        "hole_id": 2,
+        "candidate_correct": true,
+        "transform_correct": true,
+        "center_correct": true,
+        "center_error_px": 1.5811388300841898,
+        "correct": true
+      },
+      {
+        "hole_id": 3,
+        "candidate_correct": true,
+        "transform_correct": false,
+        "center_correct": true,
+        "center_error_px": 0.7071067811865476,
+        "correct": false
+      },
+      {
+        "hole_id": 4,
+        "candidate_correct": false,
+        "transform_correct": false,
+        "center_correct": true,
+        "center_error_px": 0.7071067811865476,
+        "correct": false
+      },
+      {
+        "hole_id": 5,
+        "candidate_correct": true,
+        "transform_correct": true,
+        "center_correct": true,
+        "center_error_px": 0.7071067811865476,
+        "correct": true
+      }
+    ]
+  }
+}

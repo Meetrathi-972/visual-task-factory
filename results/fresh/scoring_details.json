@@ -1,0 +1,8 @@
+{
+  "openai/gpt-6-luna/akhil_fiber_trace_7001": {
+    "correct": true
+  },
+  "anthropic/claude-haiku-5.5/akhil_fiber_trace_7001": {
+    "correct": false
+  }
+}

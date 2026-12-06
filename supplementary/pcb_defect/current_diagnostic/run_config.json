@@ -1,0 +1,16 @@
+{
+  "scope": "unvalidated PCB diagnostic; excluded from reported task scores",
+  "models": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+  ],
+  "temperature": 0,
+  "reasoning": {
+    "effort": "high"
+  },
+  "max_tokens": 64000,
+  "response_instructions": "Solve the task using only the supplied question and image(s). You may reason before answering. End with FINAL ANSWER: followed by the requested scalar or a JSON array for a sequence. For a spatial reconstruction use the JSON array of placement objects specified in the question.",
+  "task_id": "pcb_03",
+  "question": "This is a photo of an assembled PCB. Exactly one component has an assembly defect (missing part, tombstoned or flipped part, reversed polarity, misplaced part, solder bridge, bad solder joint or lifted lead). Which one? Answer its designator, e.g. R3.",
+  "limitation": "Supplied reference and image cannot be independently regenerated or validated without missing source."
+}
